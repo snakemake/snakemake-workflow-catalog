@@ -32742,46 +32742,6 @@
     "config_readme": null,
     "data_format": 3,
     "description": "515Y-926R universal 16S/18S eASV Snakemake pipeline",
-    "formatting": "[DEBUG] \n[DEBUG] In file \"/tmp/tmpaanfvvk7/workflow/Snakefile\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpaanfvvk7/workflow/rules/02-denoise-and-export-euk.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] \n[DEBUG] In file \"/tmp/tmpaanfvvk7/workflow/rules/01-split-16S-18S.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpaanfvvk7/workflow/rules/prepare_bbsplit_db.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpaanfvvk7/workflow/rules/03-merge-16S-18S.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpaanfvvk7/workflow/rules/download_databases.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpaanfvvk7/workflow/rules/04-prepare-long-data.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpaanfvvk7/workflow/rules/common.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpaanfvvk7/workflow/rules/05-internal-standard-correction.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpaanfvvk7/workflow/rules/06-generate-report.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpaanfvvk7/workflow/rules/00-remove_primers.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpaanfvvk7/workflow/rules/07-export-results.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpaanfvvk7/workflow/rules/prepare_classification_dbs.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpaanfvvk7/workflow/rules/02-denoise-and-export-prok.smk\":  Formatted content is different from original\n[INFO] 14 file(s) would be changed \ud83d\ude2c\n[INFO] 1 file(s) would be left unchanged \ud83c\udf89\n\nsnakefmt version: 0.11.5",
-    "full_name": "Nwilliams96/515FY-926R-snakemake-NW-edits",
-    "latest_release": null,
-    "linting": "/home/runner/work/snakemake-workflow-catalog/snakemake-workflow-catalog/.pixi/envs/default/lib/python3.13/site-packages/google/auth/transport/grpc.py:43: FutureWarning: grpcio < 1.83.0 does not support Post-Quantum Cryptography (PQC). Support for non-PQC environments is deprecated. In April 2027, google-auth will raise its minimum requirements to enforce grpcio >= 1.83.0. For more details on Google Cloud's post-quantum security migration, visit: https://cloud.google.com/security/resources/post-quantum-cryptography\n  warnings.warn(\nWorkflowError in file \"/tmp/tmpaanfvvk7/workflow/Snakefile\", line 9:\nWorkflow defines configfile config/config.yml but it is not present or accessible (full checked path: /tmp/tmpaanfvvk7/config/config.yml).\n",
-    "mandatory_flags": [],
-    "non_standardized_reason": [
-      "no .snakemake-workflow-catalog.yml found in repo root",
-      "no config/README.md found in repo root"
-    ],
-    "report": false,
-    "rulegraph": null,
-    "schemas": null,
-    "software_stack_deployment": null,
-    "standardized": false,
-    "stargazers_count": 0,
-    "subscribers_count": 0,
-    "topics": [],
-    "updated_at": 1792710494.0,
-    "wrappers": {
-      "bio/bgzip": {
-        "wrapper_name": "bio/bgzip",
-        "wrapper_url": "https://snakemake-wrappers.readthedocs.io/en/stable/wrappers/bio/bgzip.html",
-        "wrapper_version": "v7.2.0"
-      },
-      "bio/fastqc": {
-        "wrapper_name": "bio/fastqc",
-        "wrapper_url": "https://snakemake-wrappers.readthedocs.io/en/stable/wrappers/bio/fastqc.html",
-        "wrapper_version": "v6.0.0"
-      },
-      "bio/multiqc": {
-        "wrapper_name": "bio/multiqc",
-        "wrapper_url": "https://snakemake-wrappers.readthedocs.io/en/stable/wrappers/bio/multiqc.html",
-        "wrapper_version": "v6.0.0"
-      }
-    }
-  },
-  {
-    "config_readme": null,
-    "data_format": 3,
-    "description": "515Y-926R universal 16S/18S eASV Snakemake pipeline",
     "formatting": "[DEBUG] \n[DEBUG] In file \"/tmp/tmpbfsahuk5/workflow/rules/01-split-16S-18S.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpbfsahuk5/workflow/rules/02-denoise-and-export-euk.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpbfsahuk5/workflow/rules/05-internal-standard-correction.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpbfsahuk5/workflow/Snakefile\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpbfsahuk5/workflow/rules/00-remove_primers.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpbfsahuk5/workflow/rules/download_databases.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpbfsahuk5/workflow/rules/common.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpbfsahuk5/workflow/rules/prepare_bbsplit_db.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpbfsahuk5/workflow/rules/prepare_classification_dbs.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpbfsahuk5/workflow/rules/04-prepare-long-data.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpbfsahuk5/workflow/rules/02-denoise-and-export-prok.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpbfsahuk5/workflow/rules/07-export-results.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpbfsahuk5/workflow/rules/06-generate-report.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpbfsahuk5/workflow/rules/03-merge-16S-18S.smk\":  Formatted content is different from original\n[INFO] 14 file(s) would be changed \ud83d\ude2c\n\nsnakefmt version: 0.11.5",
     "full_name": "Nwilliams96/UniCon-IGS",
     "latest_release": null,
@@ -33364,30 +33324,6 @@
       "cell-type-deconvolution"
     ],
     "updated_at": 1669667562.0
-  },
-  {
-    "config_readme": null,
-    "data_format": 3,
-    "description": "An awesome cell-free RNA-sequencing pipeline",
-    "formatting": "[DEBUG] \n[WARNING] In file \"/tmp/tmpkm_6bfe1/workflow/rules/example.smk\":  Inline-formatted keyword \"threads\" at line 82 had its comments relocated above it.\nPEP8 recommends block comments appear before what they describe\n(see https://www.python.org/dev/peps/pep-0008/#id30)\n[WARNING] In file \"/tmp/tmpkm_6bfe1/workflow/rules/example.smk\":  Inline-formatted keyword \"threads\" at line 147 had its comments relocated above it.\nPEP8 recommends block comments appear before what they describe\n(see https://www.python.org/dev/peps/pep-0008/#id30)\n[DEBUG] In file \"/tmp/tmpkm_6bfe1/workflow/rules/example.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpkm_6bfe1/workflow/rules/hooks.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] \n[DEBUG] In file \"/tmp/tmpkm_6bfe1/workflow/Snakefile\":  Formatted content is different from original\n[INFO] 3 file(s) would be changed \ud83d\ude2c\n[INFO] 1 file(s) would be left unchanged \ud83c\udf89\n\nsnakefmt version: 0.11.5",
-    "full_name": "OpenOmics/cfRNA-seek",
-    "latest_release": null,
-    "linting": "/home/runner/work/snakemake-workflow-catalog/snakemake-workflow-catalog/.pixi/envs/default/lib/python3.13/site-packages/google/auth/transport/grpc.py:43: FutureWarning: grpcio < 1.83.0 does not support Post-Quantum Cryptography (PQC). Support for non-PQC environments is deprecated. In April 2027, google-auth will raise its minimum requirements to enforce grpcio >= 1.83.0. For more details on Google Cloud's post-quantum security migration, visit: https://cloud.google.com/security/resources/post-quantum-cryptography\n  warnings.warn(\nWorkflowError in file \"/tmp/tmpkm_6bfe1/workflow/Snakefile\", line 63:\nWorkflow defines configfile config.json but it is not present or accessible (full checked path: /tmp/tmpkm_6bfe1/config.json).\n",
-    "mandatory_flags": [],
-    "non_standardized_reason": [
-      "no .snakemake-workflow-catalog.yml found in repo root",
-      "no config/README.md found in repo root"
-    ],
-    "report": false,
-    "rulegraph": null,
-    "schemas": null,
-    "software_stack_deployment": null,
-    "standardized": false,
-    "stargazers_count": 0,
-    "subscribers_count": 0,
-    "topics": [],
-    "updated_at": 1792170503.0,
-    "wrappers": {}
   },
   {
     "config_readme": null,
@@ -35131,30 +35067,6 @@
     "subscribers_count": 0,
     "topics": [],
     "updated_at": 1771175629.0,
-    "wrappers": {}
-  },
-  {
-    "config_readme": null,
-    "data_format": 3,
-    "description": null,
-    "formatting": "[DEBUG] \n[DEBUG] In file \"/tmp/tmpj1_ehejk/workflow/Snakefile\":  Formatted content is different from original\n[INFO] 1 file(s) would be changed \ud83d\ude2c\n\nsnakefmt version: 0.11.5",
-    "full_name": "PauloSchreiner/YeastProspecta",
-    "latest_release": null,
-    "linting": "/home/runner/work/snakemake-workflow-catalog/snakemake-workflow-catalog/.pixi/envs/default/lib/python3.13/site-packages/google/auth/transport/grpc.py:43: FutureWarning: grpcio < 1.83.0 does not support Post-Quantum Cryptography (PQC). Support for non-PQC environments is deprecated. In April 2027, google-auth will raise its minimum requirements to enforce grpcio >= 1.83.0. For more details on Google Cloud's post-quantum security migration, visit: https://cloud.google.com/security/resources/post-quantum-cryptography\n  warnings.warn(\nLints for rule trim (line 58, /tmp/tmpj1_ehejk/workflow/Snakefile):\n    * No log directive defined:\n      Without a log directive, all output will be printed to the terminal. In\n      distributed environments, this means that errors are harder to discover.\n      In local environments, output of concurrent jobs will be mixed and become\n      unreadable.\n      Also see:\n      https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html#log-files\n    * Specify a conda environment or container for each rule.:\n      This way, the used software for each specific step is documented, and the\n      workflow can be executed on any machine without prerequisites.\n      Also see:\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#integrated-package-management\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#running-jobs-in-containers\n\nLints for rule trim_aggregate (line 72, /tmp/tmpj1_ehejk/workflow/Snakefile):\n    * No log directive defined:\n      Without a log directive, all output will be printed to the terminal. In\n      distributed environments, this means that errors are harder to discover.\n      In local environments, output of concurrent jobs will be mixed and become\n      unreadable.\n      Also see:\n      https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html#log-files\n\nLints for rule merge_direction_replicates (line 85, /tmp/tmpj1_ehejk/workflow/Snakefile):\n    * No log directive defined:\n      Without a log directive, all output will be printed to the terminal. In\n      distributed environments, this means that errors are harder to discover.\n      In local environments, output of concurrent jobs will be mixed and become\n      unreadable.\n      Also see:\n      https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html#log-files\n    * Specify a conda environment or container for each rule.:\n      This way, the used software for each specific step is documented, and the\n      workflow can be executed on any machine without prerequisites.\n      Also see:\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#integrated-package-management\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#running-jobs-in-containers\n\nLints for rule consensus (line 139, /tmp/tmpj1_ehejk/workflow/Snakefile):\n    * No log directive defined:\n      Without a log directive, all output will be printed to the terminal. In\n      distributed environments, this means that errors are harder to discover.\n      In local environments, output of concurrent jobs will be mixed and become\n      unreadable.\n      Also see:\n      https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html#log-files\n    * Specify a conda environment or container for each rule.:\n      This way, the used software for each specific step is documented, and the\n      workflow can be executed on any machine without prerequisites.\n      Also see:\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#integrated-package-management\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#running-jobs-in-containers\n\nLints for rule consensus_aggregate (line 157, /tmp/tmpj1_ehejk/workflow/Snakefile):\n    * No log directive defined:\n      Without a log directive, all output will be printed to the terminal. In\n      distributed environments, this means that errors are harder to discover.\n      In local environments, output of concurrent jobs will be mixed and become\n      unreadable.\n      Also see:\n      https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html#log-files\n    * Specify a conda environment or container for each rule.:\n      This way, the used software for each specific step is documented, and the\n      workflow can be executed on any machine without prerequisites.\n      Also see:\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#integrated-package-management\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#running-jobs-in-containers\n\nLints for rule blast (line 167, /tmp/tmpj1_ehejk/workflow/Snakefile):\n    * No log directive defined:\n      Without a log directive, all output will be printed to the terminal. In\n      distributed environments, this means that errors are harder to discover.\n      In local environments, output of concurrent jobs will be mixed and become\n      unreadable.\n      Also see:\n      https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html#log-files\n    * Specify a conda environment or container for each rule.:\n      This way, the used software for each specific step is documented, and the\n      workflow can be executed on any machine without prerequisites.\n      Also see:\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#integrated-package-management\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#running-jobs-in-containers\n\nLints for rule final_report (line 187, /tmp/tmpj1_ehejk/workflow/Snakefile):\n    * No log directive defined:\n      Without a log directive, all output will be printed to the terminal. In\n      distributed environments, this means that errors are harder to discover.\n      In local environments, output of concurrent jobs will be mixed and become\n      unreadable.\n      Also see:\n      https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html#log-files\n    * Specify a conda environment or container for each rule.:\n      This way, the used software for each specific step is documented, and the\n      workflow can be executed on any machine without prerequisites.\n      Also see:\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#integrated-package-management\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#running-jobs-in-containers\n\n",
-    "mandatory_flags": [],
-    "non_standardized_reason": [
-      "no .snakemake-workflow-catalog.yml found in repo root",
-      "no config/README.md found in repo root"
-    ],
-    "report": false,
-    "rulegraph": null,
-    "schemas": null,
-    "software_stack_deployment": null,
-    "standardized": false,
-    "stargazers_count": 0,
-    "subscribers_count": 0,
-    "topics": [],
-    "updated_at": 1793934756.0,
     "wrappers": {}
   },
   {
@@ -37779,30 +37691,6 @@
     "subscribers_count": 1,
     "topics": [],
     "updated_at": 1732617522.0
-  },
-  {
-    "config_readme": null,
-    "data_format": 3,
-    "description": "an essay on single cell",
-    "formatting": "[DEBUG] \n[DEBUG] In file \"/tmp/tmpdg2p5fox/Snakefile\":  Formatted content is different from original\n[INFO] 1 file(s) would be changed \ud83d\ude2c\n\nsnakefmt version: 0.11.5",
-    "full_name": "Roger-lugal/single-cell",
-    "latest_release": null,
-    "linting": null,
-    "mandatory_flags": [],
-    "non_standardized_reason": [
-      "no .snakemake-workflow-catalog.yml found in repo root",
-      "no config/README.md found in repo root"
-    ],
-    "report": false,
-    "rulegraph": null,
-    "schemas": null,
-    "software_stack_deployment": null,
-    "standardized": false,
-    "stargazers_count": 0,
-    "subscribers_count": 0,
-    "topics": [],
-    "updated_at": 1787894543.0,
-    "wrappers": {}
   },
   {
     "config_readme": null,
@@ -40562,46 +40450,6 @@
     "subscribers_count": 1,
     "topics": [],
     "updated_at": 1651719403.0
-  },
-  {
-    "config_readme": "## Workflow overview\n\nThis workflow is a best-practice workflow for `<detailed description>`.\nThe workflow is built using [snakemake](https://snakemake.readthedocs.io/en/stable/) and consists of the following steps:\n\n1. Download genome reference from NCBI\n2. Validate downloaded genome (`python` script)\n3. Simulate short read sequencing data on the fly (`dwgsim`)\n4. Check quality of input read data (`FastQC`)\n5. Collect statistics from tool output (`MultiQC`)\n\n## Running the workflow\n\n### Input data\n\nThis template workflow creates artificial sequencing data in `*.fastq.gz` format.\nIt does not contain actual input data.\nThe simulated input files are nevertheless created based on a mandatory table linked in the `config.yaml` file (default: `.test/samples.tsv`).\nThe sample sheet has the following layout:\n\n| sample  | condition | replicate | read1                      | read2                      |\n| ------- | --------- | --------- | -------------------------- | -------------------------- |\n| sample1 | wild_type | 1         | sample1.bwa.read1.fastq.gz | sample1.bwa.read2.fastq.gz |\n| sample2 | wild_type | 2         | sample2.bwa.read1.fastq.gz | sample2.bwa.read2.fastq.gz |\n",
-    "data_format": 3,
-    "description": null,
-    "formatting": null,
-    "full_name": "Siffreya/MKD_eDNA_biodiversity",
-    "latest_release": null,
-    "linting": null,
-    "mandatory_flags": {
-      "desc": null,
-      "flags": null
-    },
-    "non_standardized_reason": null,
-    "report": false,
-    "rulegraph": "digraph snakemake_dag {\n    graph[bgcolor=white, margin=0];\n    node[shape=box, style=rounded, fontname=sans,                 fontsize=10, penwidth=2];\n    edge[penwidth=2, color=grey];\n\t0[label = \"all\", color = \"0.00 0.6 0.85\", style=\"rounded\"];\n\t1[label = \"multiqc\", color = \"0.33 0.6 0.85\", style=\"rounded\"];\n\t2[label = \"fastqc\", color = \"0.11 0.6 0.85\", style=\"rounded\"];\n\t3[label = \"simulate_reads\", color = \"0.44 0.6 0.85\", style=\"rounded\"];\n\t4[label = \"validate_genome\", color = \"0.56 0.6 0.85\", style=\"rounded\"];\n\t5[label = \"get_genome\", color = \"0.22 0.6 0.85\", style=\"rounded\"];\n\t1 -> 0\n\t2 -> 1\n\t3 -> 2\n\t4 -> 3\n\t5 -> 4\n}            \n",
-    "schemas": "{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"description\":\"main configuration schema for the workflow\",\"properties\":{\"sample_sheet\":{\"type\":\"string\",\"description\":\"path to sample sheet, mandatory\",\"default\":\"config/samples.tsv\"},\"get_genome\":{\"type\":\"object\",\"properties\":{\"ncbi_ftp\":{\"type\":\"string\",\"description\":\"URL for genome retrieval from NCBI FTP server\",\"default\":\"\"}},\"required\":[\"ncbi_ftp\"]},\"simulate_reads\":{\"type\":\"object\",\"properties\":{\"read_length\":{\"type\":\"integer\",\"description\":\"length of target reads in bp\",\"default\":100},\"read_number\":{\"type\":\"integer\",\"description\":\"number of total reads to be simulated\",\"default\":10000}},\"required\":[\"read_length\",\"read_number\"]}},\"required\":[\"sample_sheet\",\"get_genome\",\"simulate_reads\"]}",
-    "software_stack_deployment": {
-      "apptainer": true,
-      "apptainer+conda": true,
-      "conda": true,
-      "report": true
-    },
-    "standardized": true,
-    "stargazers_count": 0,
-    "subscribers_count": 0,
-    "topics": [],
-    "updated_at": 1784729443.0,
-    "wrappers": {
-      "bio/fastqc": {
-        "wrapper_name": "bio/fastqc",
-        "wrapper_url": "https://snakemake-wrappers.readthedocs.io/en/stable/wrappers/bio/fastqc.html",
-        "wrapper_version": "v7.6.0"
-      },
-      "bio/multiqc": {
-        "wrapper_name": "bio/multiqc",
-        "wrapper_url": "https://snakemake-wrappers.readthedocs.io/en/stable/wrappers/bio/multiqc.html",
-        "wrapper_version": "v8.1.1"
-      }
-    }
   },
   {
     "config_readme": null,
@@ -43559,30 +43407,6 @@
     "subscribers_count": 1,
     "topics": [],
     "updated_at": 1775555710.0,
-    "wrappers": {}
-  },
-  {
-    "config_readme": null,
-    "data_format": 3,
-    "description": "BD Rhapsody meets SimpleAF. Complicated barcodes, simple counts, questionable life choices.",
-    "formatting": "[DEBUG] \n[DEBUG] In file \"/tmp/tmpsxh0j2bq/workflow/Snakefile\":  Formatted content is different from original\n[INFO] 1 file(s) would be changed \ud83d\ude2c\n\nsnakefmt version: 0.11.5",
-    "full_name": "Thokas99/SimpleRhapsody",
-    "latest_release": null,
-    "linting": "/home/runner/work/snakemake-workflow-catalog/snakemake-workflow-catalog/.pixi/envs/default/lib/python3.13/site-packages/google/auth/transport/grpc.py:43: FutureWarning: grpcio < 1.83.0 does not support Post-Quantum Cryptography (PQC). Support for non-PQC environments is deprecated. In April 2027, google-auth will raise its minimum requirements to enforce grpcio >= 1.83.0. For more details on Google Cloud's post-quantum security migration, visit: https://cloud.google.com/security/resources/post-quantum-cryptography\n  warnings.warn(\nLints for snakefile /tmp/tmpsxh0j2bq/workflow/Snakefile:\n    * Mixed rules and functions in same snakefile.:\n      Small one-liner functions used only once should be defined as lambda\n      expressions. Other functions should be collected in a common module, e.g.\n      'rules/common.smk'. This makes the workflow steps more readable.\n      Also see:\n      https://snakemake.readthedocs.io/en/latest/snakefiles/modularization.html#includes\n    * Path composition with '+' in line 11:\n      This becomes quickly unreadable. Usually, it is better to endure some\n      redundancy against having a more readable workflow. Hence, just repeat\n      common prefixes. If path composition is unavoidable, use pathlib or\n      (python >= 3.6) string formatting with f\"...\".\n\nLints for snakefile /tmp/tmpsxh0j2bq/workflow/src/required_helpers.py:\n    * Path composition with '+' in line 139:\n      This becomes quickly unreadable. Usually, it is better to endure some\n      redundancy against having a more readable workflow. Hence, just repeat\n      common prefixes. If path composition is unavoidable, use pathlib or\n      (python >= 3.6) string formatting with f\"...\".\n\nLints for rule validate_reference (line 86, /tmp/tmpsxh0j2bq/workflow/Snakefile):\n    * No log directive defined:\n      Without a log directive, all output will be printed to the terminal. In\n      distributed environments, this means that errors are harder to discover.\n      In local environments, output of concurrent jobs will be mixed and become\n      unreadable.\n      Also see:\n      https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html#log-files\n    * Migrate long run directives into scripts or notebooks:\n      Long run directives hamper workflow readability. Use the script or\n      notebook directive instead. Note that the script or notebook directive\n      does not involve boilerplate. Similar to run, you will have direct access\n      to params, input, output, and wildcards.Only use the run directive for a\n      handful of lines.\n      Also see:\n      https://snakemake.readthedocs.io/en/latest/snakefiles/rules.html#external-scripts\n      https://snakemake.readthedocs.io/en/latest/snakefiles/rules.html#jupyter-notebook-integration\n    * Param reference is a prefix of input or output file but hardcoded:\n      If this is meant to represent a file path prefix, it will fail when\n      running workflow in environments without a shared filesystem. Instead,\n      provide a function that infers the appropriate prefix from the input or\n      output file, e.g.: lambda w, input: os.path.splitext(input[0])[0]\n      Also see:\n      https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html#non-file-parameters-for-rules\n      https://snakemake.readthedocs.io/en/stable/tutorial/advanced.html#tutorial-input-functions\n\nLints for rule concat_fastqs (line 1, /tmp/tmpsxh0j2bq/workflow/src/prepare_fastq.snmk):\n    * Specify a conda environment or container for each rule.:\n      This way, the used software for each specific step is documented, and the\n      workflow can be executed on any machine without prerequisites.\n      Also see:\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#integrated-package-management\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#running-jobs-in-containers\n    * Param outdir is a prefix of input or output file but hardcoded:\n      If this is meant to represent a file path prefix, it will fail when\n      running workflow in environments without a shared filesystem. Instead,\n      provide a function that infers the appropriate prefix from the input or\n      output file, e.g.: lambda w, input: os.path.splitext(input[0])[0]\n      Also see:\n      https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html#non-file-parameters-for-rules\n      https://snakemake.readthedocs.io/en/stable/tutorial/advanced.html#tutorial-input-functions\n\nLints for rule downsample_fastqs (line 23, /tmp/tmpsxh0j2bq/workflow/src/prepare_fastq.snmk):\n    * Specify a conda environment or container for each rule.:\n      This way, the used software for each specific step is documented, and the\n      workflow can be executed on any machine without prerequisites.\n      Also see:\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#integrated-package-management\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#running-jobs-in-containers\n    * Param outdir is a prefix of input or output file but hardcoded:\n      If this is meant to represent a file path prefix, it will fail when\n      running workflow in environments without a shared filesystem. Instead,\n      provide a function that infers the appropriate prefix from the input or\n      output file, e.g.: lambda w, input: os.path.splitext(input[0])[0]\n      Also see:\n      https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html#non-file-parameters-for-rules\n      https://snakemake.readthedocs.io/en/stable/tutorial/advanced.html#tutorial-input-functions\n\nLints for rule validate_bead_version (line 53, /tmp/tmpsxh0j2bq/workflow/src/prepare_fastq.snmk):\n    * Migrate long run directives into scripts or notebooks:\n      Long run directives hamper workflow readability. Use the script or\n      notebook directive instead. Note that the script or notebook directive\n      does not involve boilerplate. Similar to run, you will have direct access\n      to params, input, output, and wildcards.Only use the run directive for a\n      handful of lines.\n      Also see:\n      https://snakemake.readthedocs.io/en/latest/snakefiles/rules.html#external-scripts\n      https://snakemake.readthedocs.io/en/latest/snakefiles/rules.html#jupyter-notebook-integration\n\nLints for rule prepare_fastq_unit (line 115, /tmp/tmpsxh0j2bq/workflow/src/prepare_fastq.snmk):\n    * Specify a conda environment or container for each rule.:\n      This way, the used software for each specific step is documented, and the\n      workflow can be executed on any machine without prerequisites.\n      Also see:\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#integrated-package-management\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#running-jobs-in-containers\n    * Param script is a prefix of input or output file but hardcoded:\n      If this is meant to represent a file path prefix, it will fail when\n      running workflow in environments without a shared filesystem. Instead,\n      provide a function that infers the appropriate prefix from the input or\n      output file, e.g.: lambda w, input: os.path.splitext(input[0])[0]\n      Also see:\n      https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html#non-file-parameters-for-rules\n      https://snakemake.readthedocs.io/en/stable/tutorial/advanced.html#tutorial-input-functions\n\nLints for rule standardize_cb_umis_cutadapt (line 141, /tmp/tmpsxh0j2bq/workflow/src/prepare_fastq.snmk):\n    * No log directive defined:\n      Without a log directive, all output will be printed to the terminal. In\n      distributed environments, this means that errors are harder to discover.\n      In local environments, output of concurrent jobs will be mixed and become\n      unreadable.\n      Also see:\n      https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html#log-files\n    * Migrate long run directives into scripts or notebooks:\n      Long run directives hamper workflow readability. Use the script or\n      notebook directive instead. Note that the script or notebook directive\n      does not involve boilerplate. Similar to run, you will have direct access\n      to params, input, output, and wildcards.Only use the run directive for a\n      handful of lines.\n      Also see:\n      https://snakemake.readthedocs.io/en/latest/snakefiles/rules.html#external-scripts\n      https://snakemake.readthedocs.io/en/latest/snakefiles/rules.html#jupyter-notebook-integration\n\nLints for rule derive_observed_whitelist (line 165, /tmp/tmpsxh0j2bq/workflow/src/prepare_fastq.snmk):\n    * Migrate long run directives into scripts or notebooks:\n      Long run directives hamper workflow readability. Use the script or\n      notebook directive instead. Note that the script or notebook directive\n      does not involve boilerplate. Similar to run, you will have direct access\n      to params, input, output, and wildcards.Only use the run directive for a\n      handful of lines.\n      Also see:\n      https://snakemake.readthedocs.io/en/latest/snakefiles/rules.html#external-scripts\n      https://snakemake.readthedocs.io/en/latest/snakefiles/rules.html#jupyter-notebook-integration\n\nLints for rule fastq_qc (line 110, /tmp/tmpsxh0j2bq/workflow/Snakefile):\n    * Migrate long run directives into scripts or notebooks:\n      Long run directives hamper workflow readability. Use the script or\n      notebook directive instead. Note that the script or notebook directive\n      does not involve boilerplate. Similar to run, you will have direct access\n      to params, input, output, and wildcards.Only use the run directive for a\n      handful of lines.\n      Also see:\n      https://snakemake.readthedocs.io/en/latest/snakefiles/rules.html#external-scripts\n      https://snakemake.readthedocs.io/en/latest/snakefiles/rules.html#jupyter-notebook-integration\n\nLints for rule simpleaf_quant (line 143, /tmp/tmpsxh0j2bq/workflow/Snakefile):\n    * Migrate long run directives into scripts or notebooks:\n      Long run directives hamper workflow readability. Use the script or\n      notebook directive instead. Note that the script or notebook directive\n      does not involve boilerplate. Similar to run, you will have direct access\n      to params, input, output, and wildcards.Only use the run directive for a\n      handful of lines.\n      Also see:\n      https://snakemake.readthedocs.io/en/latest/snakefiles/rules.html#external-scripts\n      https://snakemake.readthedocs.io/en/latest/snakefiles/rules.html#jupyter-notebook-integration\n\nLints for rule export_h5ad (line 177, /tmp/tmpsxh0j2bq/workflow/Snakefile):\n    * Specify a conda environment or container for each rule.:\n      This way, the used software for each specific step is documented, and the\n      workflow can be executed on any machine without prerequisites.\n      Also see:\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#integrated-package-management\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#running-jobs-in-containers\n    * Param script is a prefix of input or output file but hardcoded:\n      If this is meant to represent a file path prefix, it will fail when\n      running workflow in environments without a shared filesystem. Instead,\n      provide a function that infers the appropriate prefix from the input or\n      output file, e.g.: lambda w, input: os.path.splitext(input[0])[0]\n      Also see:\n      https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html#non-file-parameters-for-rules\n      https://snakemake.readthedocs.io/en/stable/tutorial/advanced.html#tutorial-input-functions\n    * Param qc is a prefix of input or output file but hardcoded:\n      If this is meant to represent a file path prefix, it will fail when\n      running workflow in environments without a shared filesystem. Instead,\n      provide a function that infers the appropriate prefix from the input or\n      output file, e.g.: lambda w, input: os.path.splitext(input[0])[0]\n      Also see:\n      https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html#non-file-parameters-for-rules\n      https://snakemake.readthedocs.io/en/stable/tutorial/advanced.html#tutorial-input-functions\n    * Param panels is a prefix of input or output file but hardcoded:\n      If this is meant to represent a file path prefix, it will fail when\n      running workflow in environments without a shared filesystem. Instead,\n      provide a function that infers the appropriate prefix from the input or\n      output file, e.g.: lambda w, input: os.path.splitext(input[0])[0]\n      Also see:\n      https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html#non-file-parameters-for-rules\n      https://snakemake.readthedocs.io/en/stable/tutorial/advanced.html#tutorial-input-functions\n\nLints for rule validate_outputs (line 214, /tmp/tmpsxh0j2bq/workflow/Snakefile):\n    * Specify a conda environment or container for each rule.:\n      This way, the used software for each specific step is documented, and the\n      workflow can be executed on any machine without prerequisites.\n      Also see:\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#integrated-package-management\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#running-jobs-in-containers\n    * Param script is a prefix of input or output file but hardcoded:\n      If this is meant to represent a file path prefix, it will fail when\n      running workflow in environments without a shared filesystem. Instead,\n      provide a function that infers the appropriate prefix from the input or\n      output file, e.g.: lambda w, input: os.path.splitext(input[0])[0]\n      Also see:\n      https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html#non-file-parameters-for-rules\n      https://snakemake.readthedocs.io/en/stable/tutorial/advanced.html#tutorial-input-functions\n    * Param panels is a prefix of input or output file but hardcoded:\n      If this is meant to represent a file path prefix, it will fail when\n      running workflow in environments without a shared filesystem. Instead,\n      provide a function that infers the appropriate prefix from the input or\n      output file, e.g.: lambda w, input: os.path.splitext(input[0])[0]\n      Also see:\n      https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html#non-file-parameters-for-rules\n      https://snakemake.readthedocs.io/en/stable/tutorial/advanced.html#tutorial-input-functions\n\n",
-    "mandatory_flags": [],
-    "non_standardized_reason": [
-      "no .snakemake-workflow-catalog.yml found in repo root",
-      "no config/README.md found in repo root"
-    ],
-    "report": false,
-    "rulegraph": null,
-    "schemas": null,
-    "software_stack_deployment": null,
-    "standardized": false,
-    "stargazers_count": 0,
-    "subscribers_count": 0,
-    "topics": [],
-    "updated_at": 1793111594.0,
     "wrappers": {}
   },
   {

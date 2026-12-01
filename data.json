@@ -125081,28 +125081,6 @@
   {
     "config_readme": null,
     "data_format": 2,
-    "description": null,
-    "formatting": "[DEBUG] \n[DEBUG] In file \"/tmp/tmprok0c_z5/workflow/Snakefile\":  Formatted content is different from original\n[INFO] 1 file(s) would be changed \ud83d\ude2c\n\nsnakefmt version: 0.11.4",
-    "full_name": "plattlab/Primary-Analysis-Workflow",
-    "latest_release": null,
-    "linting": "/tmp/tmprok0c_z5/workflow/scripts/utilities.py:766: SyntaxWarning: invalid escape sequence '\\d'\n  plasmid_alt[plasmid] = \"_\".join(re.findall(\"\\d+|\\D+\", plasmid))\nModuleNotFoundError in file \"/tmp/tmprok0c_z5/workflow/Snakefile\", line 12:\nNo module named 'pywfa'\n  File \"/tmp/tmprok0c_z5/workflow/Snakefile\", line 12, in <module>\n  File \"/tmp/tmprok0c_z5/workflow/scripts/utilities.py\", line 7, in <module>\n",
-    "mandatory_flags": [],
-    "non_standardized_reason": [
-      "no .snakemake-workflow-catalog.yml found in repo root",
-      "no config/README.md found in repo root"
-    ],
-    "report": false,
-    "software_stack_deployment": null,
-    "standardized": false,
-    "stargazers_count": 0,
-    "subscribers_count": 0,
-    "topics": [],
-    "updated_at": 1772803293.0,
-    "wrappers": {}
-  },
-  {
-    "config_readme": null,
-    "data_format": 2,
     "description": "Example of a workflow for resilient download of data",
     "formatting": "[DEBUG] \n[DEBUG] In file \"/tmp/tmpsilacz3i/workflow/Snakefile\":  Formatted content is different from original\n[INFO] 1 file(s) would be changed \ud83d\ude2c\n\nsnakefmt version: 0.10.0",
     "full_name": "pletzer/ukbfetch_workflow",
@@ -125768,28 +125746,6 @@
     "subscribers_count": 0,
     "topics": [],
     "updated_at": 1784960423.0,
-    "wrappers": {}
-  },
-  {
-    "config_readme": null,
-    "data_format": 2,
-    "description": "Scripts to fetch specific binaries to be synced to TSD's s3-api dir",
-    "formatting": "[DEBUG] \n[DEBUG] In file \"/tmp/tmpj89fk4ml/Snakefile\":  Formatted content is different from original\n[INFO] 1 file(s) would be changed \ud83d\ude2c\n\nsnakefmt version: 0.11.2",
-    "full_name": "precimed/tsd_software",
-    "latest_release": null,
-    "linting": "Lints for rule download_binary (line 17, /tmp/tmpj89fk4ml/Snakefile):\n    * No log directive defined:\n      Without a log directive, all output will be printed to the terminal. In\n      distributed environments, this means that errors are harder to discover.\n      In local environments, output of concurrent jobs will be mixed and become\n      unreadable.\n      Also see:\n      https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html#log-files\n    * Specify a conda environment or container for each rule.:\n      This way, the used software for each specific step is documented, and the\n      workflow can be executed on any machine without prerequisites.\n      Also see:\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#integrated-package-management\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#running-jobs-in-containers\n\nLints for rule unpack_binary (line 29, /tmp/tmpj89fk4ml/Snakefile):\n    * No log directive defined:\n      Without a log directive, all output will be printed to the terminal. In\n      distributed environments, this means that errors are harder to discover.\n      In local environments, output of concurrent jobs will be mixed and become\n      unreadable.\n      Also see:\n      https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html#log-files\n    * Specify a conda environment or container for each rule.:\n      This way, the used software for each specific step is documented, and the\n      workflow can be executed on any machine without prerequisites.\n      Also see:\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#integrated-package-management\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#running-jobs-in-containers\n\n",
-    "mandatory_flags": [],
-    "non_standardized_reason": [
-      "no .snakemake-workflow-catalog.yml found in repo root",
-      "no config/README.md found in repo root"
-    ],
-    "report": false,
-    "software_stack_deployment": null,
-    "standardized": false,
-    "stargazers_count": 0,
-    "subscribers_count": 0,
-    "topics": [],
-    "updated_at": 1761159933.0,
     "wrappers": {}
   },
   {
@@ -128337,30 +128293,6 @@
     "subscribers_count": 1,
     "topics": [],
     "updated_at": 1640076249.0
-  },
-  {
-    "config_readme": "<p>Describe how to configure the workflow (using config.yaml and maybe additional files).\nAll of them need to be present with example entries inside of the config folder.</p>\n",
-    "data_format": 2,
-    "description": null,
-    "formatting": "[DEBUG] \n[DEBUG] In file \"/tmp/tmp1nifawkn/workflow/Snakefile\":  Formatted content is different from original\n[INFO] 1 file(s) would be changed \ud83d\ude2c\n\nsnakefmt version: 0.8.5",
-    "full_name": "rcavalcante/test_snakemake_pipeline",
-    "latest_release": null,
-    "linting": null,
-    "mandatory_flags": {
-      "desc": null,
-      "flags": null
-    },
-    "report": true,
-    "software_stack_deployment": {
-      "conda": true,
-      "singularity": false,
-      "singularity+conda": false
-    },
-    "standardized": true,
-    "stargazers_count": 0,
-    "subscribers_count": 1,
-    "topics": [],
-    "updated_at": 1698957156.0
   },
   {
     "config_readme": null,
@@ -133229,30 +133161,6 @@
   },
   {
     "config_readme": null,
-    "data_format": 3,
-    "description": null,
-    "formatting": "[DEBUG] \n[DEBUG] In file \"/tmp/tmpfrnep3m_/Snakefile\":  Formatted content is different from original\n[INFO] 1 file(s) would be changed \ud83d\ude2c\n\nsnakefmt version: 0.11.5",
-    "full_name": "scmdcunha/DietGeoTrack",
-    "latest_release": null,
-    "linting": "WorkflowError in file \"/tmp/tmpfrnep3m_/Snakefile\", line 15:\nWorkflow defines configfile config.yaml but it is not present or accessible (full checked path: /tmp/tmpfrnep3m_/config.yaml).\n",
-    "mandatory_flags": [],
-    "non_standardized_reason": [
-      "no .snakemake-workflow-catalog.yml found in repo root",
-      "no config/README.md found in repo root"
-    ],
-    "report": false,
-    "rulegraph": null,
-    "schemas": null,
-    "software_stack_deployment": null,
-    "standardized": false,
-    "stargazers_count": 0,
-    "subscribers_count": 0,
-    "topics": [],
-    "updated_at": 1777947513.0,
-    "wrappers": {}
-  },
-  {
-    "config_readme": null,
     "data_format": 2,
     "description": "Code for MinION Plasmid Sequence Verification pipeline",
     "formatting": "[DEBUG] \n[DEBUG] In file \"/tmp/tmpue3s2xk4/Snakefile\":  Formatted content is different from original\n[INFO] 1 file(s) would be changed \ud83d\ude2c\n\nsnakefmt version: 0.8.4",
@@ -134937,30 +134845,6 @@
     "subscribers_count": 0,
     "topics": [],
     "updated_at": 1782445518.0,
-    "wrappers": {}
-  },
-  {
-    "config_readme": null,
-    "data_format": 3,
-    "description": "in vitro FOOtprinting with DeamInasE",
-    "formatting": "[DEBUG] \n[DEBUG] In file \"/tmp/tmpab5i98mf/Snakefile\":  Formatted content is different from original\n[INFO] 1 file(s) would be changed \ud83d\ude2c\n\nsnakefmt version: 0.11.5",
-    "full_name": "shenxiaoke/ivtFOODIE",
-    "latest_release": null,
-    "linting": "Lints for rule setup_rawdata (line 114, /tmp/tmpab5i98mf/Snakefile):\n    * Specify a conda environment or container for each rule.:\n      This way, the used software for each specific step is documented, and the\n      workflow can be executed on any machine without prerequisites.\n      Also see:\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#integrated-package-management\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#running-jobs-in-containers\n    * Param out_dir is a prefix of input or output file but hardcoded:\n      If this is meant to represent a file path prefix, it will fail when\n      running workflow in environments without a shared filesystem. Instead,\n      provide a function that infers the appropriate prefix from the input or\n      output file, e.g.: lambda w, input: os.path.splitext(input[0])[0]\n      Also see:\n      https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html#non-file-parameters-for-rules\n      https://snakemake.readthedocs.io/en/stable/tutorial/advanced.html#tutorial-input-functions\n\nLints for rule split_fastq (line 167, /tmp/tmpab5i98mf/Snakefile):\n    * Specify a conda environment or container for each rule.:\n      This way, the used software for each specific step is documented, and the\n      workflow can be executed on any machine without prerequisites.\n      Also see:\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#integrated-package-management\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#running-jobs-in-containers\n    * Shell command directly uses variable BISMARK_ENV from outside of the rule:\n      It is recommended to pass all files as input and output, and non-file\n      parameters via the params directive. Otherwise, provenance tracking is\n      less accurate.\n      Also see:\n      https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html#non-file-parameters-for-rules\n    * Param outdir is a prefix of input or output file but hardcoded:\n      If this is meant to represent a file path prefix, it will fail when\n      running workflow in environments without a shared filesystem. Instead,\n      provide a function that infers the appropriate prefix from the input or\n      output file, e.g.: lambda w, input: os.path.splitext(input[0])[0]\n      Also see:\n      https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html#non-file-parameters-for-rules\n      https://snakemake.readthedocs.io/en/stable/tutorial/advanced.html#tutorial-input-functions\n    * Param input_dir is a prefix of input or output file but hardcoded:\n      If this is meant to represent a file path prefix, it will fail when\n      running workflow in environments without a shared filesystem. Instead,\n      provide a function that infers the appropriate prefix from the input or\n      output file, e.g.: lambda w, input: os.path.splitext(input[0])[0]\n      Also see:\n      https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html#non-file-parameters-for-rules\n      https://snakemake.readthedocs.io/en/stable/tutorial/advanced.html#tutorial-input-functions\n\nLints for rule process_part (line 235, /tmp/tmpab5i98mf/Snakefile):\n    * Specify a conda environment or container for each rule.:\n      This way, the used software for each specific step is documented, and the\n      workflow can be executed on any machine without prerequisites.\n      Also see:\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#integrated-package-management\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#running-jobs-in-containers\n    * Param hm is a prefix of input or output file but hardcoded:\n      If this is meant to represent a file path prefix, it will fail when\n      running workflow in environments without a shared filesystem. Instead,\n      provide a function that infers the appropriate prefix from the input or\n      output file, e.g.: lambda w, input: os.path.splitext(input[0])[0]\n      Also see:\n      https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html#non-file-parameters-for-rules\n      https://snakemake.readthedocs.io/en/stable/tutorial/advanced.html#tutorial-input-functions\n\nLints for rule merge_and_analysis (line 282, /tmp/tmpab5i98mf/Snakefile):\n    * Specify a conda environment or container for each rule.:\n      This way, the used software for each specific step is documented, and the\n      workflow can be executed on any machine without prerequisites.\n      Also see:\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#integrated-package-management\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#running-jobs-in-containers\n    * Param hm is a prefix of input or output file but hardcoded:\n      If this is meant to represent a file path prefix, it will fail when\n      running workflow in environments without a shared filesystem. Instead,\n      provide a function that infers the appropriate prefix from the input or\n      output file, e.g.: lambda w, input: os.path.splitext(input[0])[0]\n      Also see:\n      https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html#non-file-parameters-for-rules\n      https://snakemake.readthedocs.io/en/stable/tutorial/advanced.html#tutorial-input-functions\n\nLints for rule plot_conversion (line 331, /tmp/tmpab5i98mf/Snakefile):\n    * Specify a conda environment or container for each rule.:\n      This way, the used software for each specific step is documented, and the\n      workflow can be executed on any machine without prerequisites.\n      Also see:\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#integrated-package-management\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#running-jobs-in-containers\n    * Shell command directly uses variable HM from outside of the rule:\n      It is recommended to pass all files as input and output, and non-file\n      parameters via the params directive. Otherwise, provenance tracking is\n      less accurate.\n      Also see:\n      https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html#non-file-parameters-for-rules\n    * Shell command directly uses variable HM from outside of the rule:\n      It is recommended to pass all files as input and output, and non-file\n      parameters via the params directive. Otherwise, provenance tracking is\n      less accurate.\n      Also see:\n      https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html#non-file-parameters-for-rules\n\n",
-    "mandatory_flags": [],
-    "non_standardized_reason": [
-      "no .snakemake-workflow-catalog.yml found in repo root",
-      "no config/README.md found in repo root"
-    ],
-    "report": false,
-    "rulegraph": null,
-    "schemas": null,
-    "software_stack_deployment": null,
-    "standardized": false,
-    "stargazers_count": 1,
-    "subscribers_count": 0,
-    "topics": [],
-    "updated_at": 1775288996.0,
     "wrappers": {}
   },
   {
@@ -138486,30 +138370,6 @@
     "subscribers_count": 0,
     "topics": [],
     "updated_at": 1782398417.0,
-    "wrappers": {}
-  },
-  {
-    "config_readme": null,
-    "data_format": 3,
-    "description": "Scripts for assessing the quality of the reference genome, which was assembled by Dovetail Genomics. Note, this does NOT contain assembly scripts.",
-    "formatting": "[DEBUG] \n[DEBUG] In file \"/tmp/tmploitfvgb/Snakefile\":  Formatted content is different from original\n[INFO] 1 file(s) would be changed \ud83d\ude2c\n\nsnakefmt version: 0.11.5",
-    "full_name": "socameron/lupinus-perennis-reference-genome",
-    "latest_release": null,
-    "linting": "/home/runner/work/snakemake-workflow-catalog/snakemake-workflow-catalog/.pixi/envs/default/lib/python3.13/site-packages/google/auth/transport/grpc.py:43: FutureWarning: grpcio < 1.83.0 does not support Post-Quantum Cryptography (PQC). Support for non-PQC environments is deprecated. In April 2027, google-auth will raise its minimum requirements to enforce grpcio >= 1.83.0. For more details on Google Cloud's post-quantum security migration, visit: https://cloud.google.com/security/resources/post-quantum-cryptography\n  warnings.warn(\nWorkflowError in file \"/tmp/tmploitfvgb/Snakefile\", line 9:\nCopy config/config.example.json to config/config.local.json and configure input paths.\n  File \"/tmp/tmploitfvgb/Snakefile\", line 9, in <module>\n",
-    "mandatory_flags": [],
-    "non_standardized_reason": [
-      "no .snakemake-workflow-catalog.yml found in repo root",
-      "no config/README.md found in repo root"
-    ],
-    "report": false,
-    "rulegraph": null,
-    "schemas": null,
-    "software_stack_deployment": null,
-    "standardized": false,
-    "stargazers_count": 0,
-    "subscribers_count": 0,
-    "topics": [],
-    "updated_at": 1793621832.0,
     "wrappers": {}
   },
   {

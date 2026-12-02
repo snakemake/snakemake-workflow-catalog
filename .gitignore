@@ -6,6 +6,11 @@ __pycache__/
 # C extensions
 *.so
 
+# Pixi lock file, we want the latest stable snakemake,
+# so that we don't want the lockfile
+# in the repo.
+/pixi.lock
+
 # Distribution / packaging
 .Python
 build/

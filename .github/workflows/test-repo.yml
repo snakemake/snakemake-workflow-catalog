@@ -12,7 +12,7 @@ jobs:
     if: >-
       startsWith(github.event.comment.body, '/catalog test repo')
     steps:
-      - uses: actions/github-script@v5
+      - uses: actions/github-script@v9
         id: info
         env:
           BODY: ${{ github.event.comment.body }}
@@ -52,11 +52,9 @@ jobs:
           body: |
             Testing catalog parsing for repository https://github.com/${{ fromJSON(steps.info.outputs.result).test_repo }}.
             Results: https://github.com/snakemake/snakemake-workflow-catalog/actions/workflows/test-repo.yml
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - uses: prefix-dev/setup-pixi@v0
-        with:
-          cache: true
 
       - name: generate-catalog
         env:

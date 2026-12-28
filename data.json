@@ -16465,6 +16465,30 @@
   },
   {
     "config_readme": null,
+    "data_format": 3,
+    "description": "pypsa-de repo, verwendet zu Beginn der MA-Bearbeitung",
+    "formatting": "[DEBUG] \n[DEBUG] \n[DEBUG] \n[DEBUG] \n[DEBUG] \n[DEBUG] \n[DEBUG] \n[DEBUG] \n[DEBUG] \n[DEBUG] \n[DEBUG] \n[DEBUG] \n[DEBUG] In file \"/tmp/tmpepe4s_lu/rules/postprocess.smk\":  Formatted content is different from original\n[INFO] 1 file(s) would be changed \ud83d\ude2c\n[INFO] 11 file(s) would be left unchanged \ud83c\udf89\n\nsnakefmt version: 0.11.5",
+    "full_name": "FinLaBertram/pypsa-de",
+    "latest_release": null,
+    "linting": "/home/runner/work/snakemake-workflow-catalog/snakemake-workflow-catalog/.pixi/envs/default/lib/python3.13/site-packages/google/auth/transport/grpc.py:43: FutureWarning: grpcio < 1.83.0 does not support Post-Quantum Cryptography (PQC). Support for non-PQC environments is deprecated. In April 2027, google-auth will raise its minimum requirements to enforce grpcio >= 1.83.0. For more details on Google Cloud's post-quantum security migration, visit: https://cloud.google.com/security/resources/post-quantum-cryptography\n  warnings.warn(\nUsing workflow specific profile profiles/default for setting default command line arguments.\nusage: snakemake [-h] [--dry-run] [--profile PROFILE]\n                 [--workflow-profile WORKFLOW_PROFILE] [--cache [RULE ...]]\n                 [--snakefile FILE] [--cores N] [--jobs N] [--local-cores N]\n                 [--resources NAME=INT [NAME=INT ...]]\n                 [--set-threads RULE=THREADS [RULE=THREADS ...]]\n                 [--max-threads MAX_THREADS]\n                 [--set-resources RULE:RESOURCE=VALUE [RULE:RESOURCE=VALUE ...]]\n                 [--set-scatter NAME=SCATTERITEMS [NAME=SCATTERITEMS ...]]\n                 [--set-resource-scopes RESOURCE=[global|local] [RESOURCE=[global|local] ...]]\n                 [--default-resources [NAME=INT ...]]\n                 [--preemptible-rules [PREEMPTIBLE_RULES ...]]\n                 [--preemptible-retries PREEMPTIBLE_RETRIES]\n                 [--configfile FILE [FILE ...]] [--config [KEY=VALUE ...]]\n                 [--replace-workflow-config] [--envvars VARNAME [VARNAME ...]]\n                 [--directory DIR] [--touch] [--keep-going]\n                 [--rerun-triggers {code,input,mtime,params,software-env} [{code,input,mtime,params,software-env} ...]]\n                 [--force] [--executor {local,dryrun,touch}] [--forceall]\n                 [--forcerun [TARGET ...]]\n                 [--consider-ancient RULE=INPUTITEMS [RULE=INPUTITEMS ...]]\n                 [--prioritize TARGET [TARGET ...]]\n                 [--batch RULE=BATCH/BATCHES] [--until TARGET [TARGET ...]]\n                 [--omit-from TARGET [TARGET ...]] [--rerun-incomplete]\n                 [--shadow-prefix DIR]\n                 [--strict-dag-evaluation {cyclic-graph,functions,periodic-wildcards} [{cyclic-graph,functions,periodic-wildcards} ...]]\n                 [--scheduler [{greedy,ilp}]]\n                 [--conda-base-path CONDA_BASE_PATH] [--no-subworkflows]\n                 [--precommand PRECOMMAND] [--groups GROUPS [GROUPS ...]]\n                 [--group-components GROUP_COMPONENTS [GROUP_COMPONENTS ...]]\n                 [--report [FILE]] [--report-after-run]\n                 [--report-stylesheet CSSFILE] [--report-metadata FILE]\n                 [--reporter PLUGIN] [--draft-notebook TARGET]\n                 [--edit-notebook TARGET] [--notebook-listen IP:PORT]\n                 [--lint [{text,json}]] [--generate-unit-tests [TESTPATH]]\n                 [--containerize [{dockerfile,apptainer}]] [--export-cwl FILE]\n                 [--list-rules] [--list-target-rules]\n                 [--dag [{dot,mermaid-js}]] [--rulegraph [{dot,mermaid-js}]]\n                 [--filegraph] [--d3dag] [--summary] [--detailed-summary]\n                 [--archive FILE] [--cleanup-metadata FILE [FILE ...]]\n                 [--cleanup-shadow] [--skip-script-cleanup] [--unlock]\n                 [--list-changes {params,code,input}] [--list-input-changes]\n                 [--list-params-changes] [--list-untracked]\n                 [--delete-all-output | --delete-temp-output]\n                 [--keep-incomplete] [--drop-metadata] [--version]\n                 [--printshellcmds] [--debug-dag] [--nocolor]\n                 [--quiet [{all,host,progress,reason,rules} ...]]\n                 [--print-compilation] [--verbose] [--force-use-threads]\n                 [--allow-ambiguity] [--nolock] [--ignore-incomplete]\n                 [--max-inventory-time SECONDS] [--trust-io-cache]\n                 [--max-checksum-file-size SIZE] [--latency-wait SECONDS]\n                 [--wait-for-free-local-storage WAIT_FOR_FREE_LOCAL_STORAGE]\n                 [--wait-for-files [FILE ...]] [--wait-for-files-file FILE]\n                 [--runtime-source-cache-path PATH]\n                 [--queue-input-wait-time SECONDS]\n                 [--omit-flags OMIT_FLAGS [OMIT_FLAGS ...]] [--notemp]\n                 [--all-temp] [--unneeded-temp-files FILE [FILE ...]]\n                 [--keep-storage-local-copies] [--not-retrieve-storage]\n                 [--target-files-omit-workdir-adjustment]\n                 [--allowed-rules ALLOWED_RULES [ALLOWED_RULES ...]]\n                 [--max-jobs-per-timespan MAX_JOBS_PER_TIMESPAN]\n                 [--max-status-checks-per-second MAX_STATUS_CHECKS_PER_SECOND]\n                 [--seconds-between-status-checks SECONDS_BETWEEN_STATUS_CHECKS]\n                 [--retries RETRIES] [--wrapper-prefix WRAPPER_PREFIX]\n                 [--default-storage-provider DEFAULT_STORAGE_PROVIDER]\n                 [--default-storage-prefix DEFAULT_STORAGE_PREFIX]\n                 [--local-storage-prefix LOCAL_STORAGE_PREFIX]\n                 [--remote-job-local-storage-prefix REMOTE_JOB_LOCAL_STORAGE_PREFIX]\n                 [--shared-fs-usage {input-output,persistence,software-deployment,software-deployment-cache,source-cache,sources,storage-local-copies,none} [{input-output,persistence,software-deployment,software-deployment-cache,source-cache,sources,storage-local-copies,none} ...]]\n                 [--scheduler-greediness SCHEDULER_GREEDINESS]\n                 [--scheduler-subsample SCHEDULER_SUBSAMPLE] [--no-hooks]\n                 [--debug] [--runtime-profile FILE]\n                 [--local-groupid LOCAL_GROUPID] [--attempt ATTEMPT]\n                 [--show-failed-logs] [--logger {} [{} ...]]\n                 [--job-deploy-sources] [--benchmark-extended]\n                 [--persistence-backend {db,file}]\n                 [--persistence-backend-db-url PERSISTENCE_BACKEND_DB_URL]\n                 [--container-image IMAGE] [--immediate-submit]\n                 [--jobscript SCRIPT] [--jobname NAME]\n                 [--software-deployment-method {apptainer,conda,env-modules} [{apptainer,conda,env-modules} ...]]\n                 [--container-cleanup-images] [--use-conda]\n                 [--conda-not-block-search-path-envvars] [--list-conda-envs]\n                 [--conda-prefix DIR] [--conda-cleanup-envs]\n                 [--conda-cleanup-pkgs [{tarballs,cache}]]\n                 [--conda-create-envs-only] [--conda-frontend {conda,mamba}]\n                 [--use-apptainer] [--apptainer-prefix DIR]\n                 [--apptainer-args ARGS] [--use-envmodules]\n                 [--deploy-sources QUERY CHECKSUM]\n                 [--target-jobs TARGET_JOBS [TARGET_JOBS ...]]\n                 [--mode {remote,subprocess,default}]\n                 [--scheduler-solver-path SCHEDULER_SOLVER_PATH]\n                 [--max-jobs-per-second MAX_JOBS_PER_SECOND]\n                 [--storage-azure-max-requests-per-second [TAG::]VALUE [[TAG::]VALUE ...]]\n                 [--storage-azure-account-name [TAG::]VALUE [[TAG::]VALUE ...]]\n                 [--storage-ftp-max-requests-per-second [TAG::]VALUE [[TAG::]VALUE ...]]\n                 [--storage-ftp-username [TAG::]VALUE [[TAG::]VALUE ...]]\n                 [--storage-ftp-password [TAG::]VALUE [[TAG::]VALUE ...]]\n                 [--storage-ftp-active-mode]\n                 [--storage-gcs-max-requests-per-second [TAG::]VALUE [[TAG::]VALUE ...]]\n                 [--storage-gcs-project [TAG::]VALUE [[TAG::]VALUE ...]]\n                 [--storage-gcs-stay-on-remote [TAG::]VALUE [[TAG::]VALUE ...]]\n                 [--storage-gcs-retries [TAG::]VALUE [[TAG::]VALUE ...]]\n                 [--storage-http-max-requests-per-second [TAG::]VALUE [[TAG::]VALUE ...]]\n                 [--storage-http-auth [TAG::]AUTH_TYPE=ARG1,ARG2,... [[TAG::]AUTH_TYPE=ARG1,ARG2,... ...]]\n                 [--storage-http-allow-redirects [TAG::]VALUE [[TAG::]VALUE ...]]\n                 [--storage-http-supports-head [TAG::]VALUE [[TAG::]VALUE ...]]\n                 [--storage-irods-max-requests-per-second [TAG::]VALUE [[TAG::]VALUE ...]]\n                 [--storage-irods-host [TAG::]VALUE [[TAG::]VALUE ...]]\n                 [--storage-irods-port [TAG::]VALUE [[TAG::]VALUE ...]]\n                 [--storage-irods-username [TAG::]VALUE [[TAG::]VALUE ...]]\n                 [--storage-irods-password [TAG::]VALUE [[TAG::]VALUE ...]]\n                 [--storage-irods-zone [TAG::]VALUE [[TAG::]VALUE ...]]\n                 [--storage-irods-home [TAG::]VALUE [[TAG::]VALUE ...]]\n                 [--storage-irods-authentication-scheme [TAG::]VALUE [[TAG::]VALUE ...]]\n                 [--storage-irods-encryption-algorithm [TAG::]VALUE [[TAG::]VALUE ...]]\n                 [--storage-irods-encryption-key-size [TAG::]VALUE [[TAG::]VALUE ...]]\n                 [--storage-irods-encryption-num-hash-rounds [TAG::]VALUE [[TAG::]VALUE ...]]\n                 [--storage-irods-encryption-salt-size [TAG::]VALUE [[TAG::]VALUE ...]]\n                 [--storage-irods-client-server-negotiation [TAG::]VALUE [[TAG::]VALUE ...]]\n                 [--storage-irods-client-server-policy [TAG::]VALUE [[TAG::]VALUE ...]]\n                 [--storage-irods-ssl-verify-server [TAG::]VALUE [[TAG::]VALUE ...]]\n                 [--storage-irods-ssl-ca-certificate-file [TAG::]VALUE [[TAG::]VALUE ...]]\n                 [--storage-irods-use-ssl]\n                 [--storage-s3-max-requests-per-second [TAG::]VALUE [[TAG::]VALUE ...]]\n                 [--storage-s3-endpoint-url [TAG::]VALUE [[TAG::]VALUE ...]]\n                 [--storage-s3-region [TAG::]VALUE [[TAG::]VALUE ...]]\n                 [--storage-s3-access-key [TAG::]VALUE [[TAG::]VALUE ...]]\n                 [--storage-s3-secret-key [TAG::]VALUE [[TAG::]VALUE ...]]\n                 [--storage-s3-token [TAG::]VALUE [[TAG::]VALUE ...]]\n                 [--storage-s3-signature-version [TAG::]VALUE [[TAG::]VALUE ...]]\n                 [--storage-s3-retries [TAG::]VALUE [[TAG::]VALUE ...]]\n                 [--storage-xrootd-max-requests-per-second [TAG::]VALUE [[TAG::]VALUE ...]]\n                 [--storage-xrootd-host [TAG::]VALUE [[TAG::]VALUE ...]]\n                 [--storage-xrootd-port [TAG::]VALUE [[TAG::]VALUE ...]]\n                 [--storage-xrootd-username [TAG::]VALUE [[TAG::]VALUE ...]]\n                 [--storage-xrootd-password [TAG::]VALUE [[TAG::]VALUE ...]]\n                 [--storage-xrootd-protocol [TAG::]VALUE [[TAG::]VALUE ...]]\n                 [--storage-xrootd-url-decorator [TAG::]VALUE [[TAG::]VALUE ...]]\n                 [--storage-xrootd-glob-wildcards-max-depth [TAG::]VALUE [[TAG::]VALUE ...]]\n                 [--storage-zenodo-max-requests-per-second [TAG::]VALUE [[TAG::]VALUE ...]]\n                 [--storage-zenodo-access-token [TAG::]VALUE [[TAG::]VALUE ...]]\n                 [--storage-zenodo-restricted-access-token [TAG::]VALUE [[TAG::]VALUE ...]]\n                 [--storage-zenodo-sandbox] [--report-html-path VALUE]\n                 [--report-html-stylesheet-path VALUE]\n                 [--scheduler-greedy-greediness VALUE]\n                 [--scheduler-greedy-omit-prioritize-by-temp-and-input]\n                 [--scheduler-ilp-solver VALUE]\n                 [--scheduler-ilp-solver-path VALUE]\n                 [targets ...]\nsnakemake: error: argument --logger: invalid choice: 'pypsa' (choose from )\n",
+    "mandatory_flags": [],
+    "non_standardized_reason": [
+      "no .snakemake-workflow-catalog.yml found in repo root",
+      "no config/README.md found in repo root"
+    ],
+    "report": false,
+    "rulegraph": null,
+    "schemas": null,
+    "software_stack_deployment": null,
+    "standardized": false,
+    "stargazers_count": 0,
+    "subscribers_count": 0,
+    "topics": [],
+    "updated_at": 1797862668.0,
+    "wrappers": {}
+  },
+  {
+    "config_readme": null,
     "data_format": 2,
     "description": "Recovery of prokaryotic genomes from shotgun metagenomic sequencing data",
     "formatting": "[INFO] 1 file(s) would be changed \ud83d\ude2c\n",
@@ -79948,6 +79972,30 @@
   },
   {
     "config_readme": null,
+    "data_format": 3,
+    "description": null,
+    "formatting": "[DEBUG] \n[DEBUG] In file \"/tmp/tmpfhnsx986/workflow/rules/quant.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpfhnsx986/workflow/rules/report.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] \n[ERROR] In file \"/tmp/tmpfhnsx986/workflow/rules/variants.smk\":  InvalidPython: Black error:\n```\nCannot parse for target version Python 3.13: 4:4:     VCF_FINAL = f\"{OUT}/variants/variants.vcf.gz\"\n\n(Note reported line number may be incorrect, as snakefmt could not determine the true line number)\n```\n\n[DEBUG] In file \"/tmp/tmpfhnsx986/workflow/rules/variants.smk\":  \n[DEBUG] In file \"/tmp/tmpfhnsx986/workflow/rules/salmon.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpfhnsx986/workflow/rules/enrichment.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpfhnsx986/workflow/rules/copynumber.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpfhnsx986/workflow/rules/reference.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] \n[DEBUG] \n[DEBUG] In file \"/tmp/tmpfhnsx986/workflow/rules/qc.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpfhnsx986/workflow/rules/align_prokaryote.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] \n[DEBUG] In file \"/tmp/tmpfhnsx986/workflow/rules/dge.smk\":  Formatted content is different from original\n[DEBUG] \n[ERROR] In file \"/tmp/tmpfhnsx986/workflow/rules/qc_extended.smk\":  InvalidPython: Black error:\n```\nCannot parse for target version Python 3.13: 5:4:     QC_BED = f\"{REF}/genes.bed12\"\n\n(Note reported line number may be incorrect, as snakefmt could not determine the true line number)\n```\n\n[DEBUG] In file \"/tmp/tmpfhnsx986/workflow/rules/qc_extended.smk\":  \n[DEBUG] In file \"/tmp/tmpfhnsx986/workflow/rules/common.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpfhnsx986/workflow/rules/reads.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpfhnsx986/workflow/rules/repeats.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] \n[DEBUG] In file \"/tmp/tmpfhnsx986/workflow/Snakefile\":  Formatted content is different from original\n[INFO] 2 file(s) raised parsing errors \ud83e\udd15\n[INFO] 13 file(s) would be changed \ud83d\ude2c\n[INFO] 5 file(s) would be left unchanged \ud83c\udf89\n\nsnakefmt version: 0.11.5",
+    "full_name": "dsanleo/RNA-seq-snakemake",
+    "latest_release": null,
+    "linting": "/home/runner/work/snakemake-workflow-catalog/snakemake-workflow-catalog/.pixi/envs/default/lib/python3.13/site-packages/google/auth/transport/grpc.py:43: FutureWarning: grpcio < 1.83.0 does not support Post-Quantum Cryptography (PQC). Support for non-PQC environments is deprecated. In April 2027, google-auth will raise its minimum requirements to enforce grpcio >= 1.83.0. For more details on Google Cloud's post-quantum security migration, visit: https://cloud.google.com/security/resources/post-quantum-cryptography\n  warnings.warn(\nWorkflowError in file \"/tmp/tmpfhnsx986/workflow/rules/common.smk\", line 224:\nSample KTST_1: FASTQ not found: /data/sbg/dsanleon/SynBio4Flav_RNAseq/X204SC23063092-Z01-F001/01.RawData/a1/a1_ZKRN230011769-1A_HHKT2DSX7_L4_1.fq.gz\n  File \"/tmp/tmpfhnsx986/workflow/rules/common.smk\", line 224, in <module>\n",
+    "mandatory_flags": [],
+    "non_standardized_reason": [
+      "no .snakemake-workflow-catalog.yml found in repo root",
+      "no config/README.md found in repo root"
+    ],
+    "report": false,
+    "rulegraph": null,
+    "schemas": null,
+    "software_stack_deployment": null,
+    "standardized": false,
+    "stargazers_count": 0,
+    "subscribers_count": 1,
+    "topics": [],
+    "updated_at": 1677746218.0,
+    "wrappers": {}
+  },
+  {
+    "config_readme": null,
     "data_format": 2,
     "description": "Repository for FAccT sprint",
     "formatting": null,
@@ -93550,10 +93598,10 @@
     "config_readme": null,
     "data_format": 3,
     "description": "fusions",
-    "formatting": "[DEBUG] \n[DEBUG] In file \"/tmp/tmpghbnf5pr/hydra-genetics-fusions-c9e1582/workflow/rules/juli.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] \n[DEBUG] In file \"/tmp/tmpghbnf5pr/hydra-genetics-fusions-c9e1582/workflow/rules/star_fusion.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpghbnf5pr/hydra-genetics-fusions-c9e1582/workflow/rules/arriba.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpghbnf5pr/hydra-genetics-fusions-c9e1582/workflow/rules/common.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpghbnf5pr/hydra-genetics-fusions-c9e1582/workflow/rules/fuseq_wes.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpghbnf5pr/hydra-genetics-fusions-c9e1582/workflow/rules/fusioncatcher.smk\":  Formatted content is different from original\n[DEBUG] \n<unknown>:3: SyntaxWarning: invalid escape sequence '\\)'\n[DEBUG] In file \"/tmp/tmpghbnf5pr/hydra-genetics-fusions-c9e1582/workflow/rules/gene_fuse.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpghbnf5pr/hydra-genetics-fusions-c9e1582/workflow/rules/ctat_splicing.smk\":  Formatted content is different from original\n[INFO] 8 file(s) would be changed \ud83d\ude2c\n[INFO] 1 file(s) would be left unchanged \ud83c\udf89\n\nsnakefmt version: 0.11.5",
+    "formatting": "[DEBUG] \n[DEBUG] In file \"/tmp/tmpwnngfsio/hydra-genetics-fusions-7fefd74/workflow/rules/arriba.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpwnngfsio/hydra-genetics-fusions-7fefd74/workflow/rules/fuseq_wes.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] \n[DEBUG] In file \"/tmp/tmpwnngfsio/hydra-genetics-fusions-7fefd74/workflow/rules/ctat_splicing.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpwnngfsio/hydra-genetics-fusions-7fefd74/workflow/rules/fusioncatcher.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpwnngfsio/hydra-genetics-fusions-7fefd74/workflow/rules/star_fusion.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpwnngfsio/hydra-genetics-fusions-7fefd74/workflow/rules/common.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpwnngfsio/hydra-genetics-fusions-7fefd74/workflow/rules/juli.smk\":  Formatted content is different from original\n[DEBUG] \n<unknown>:3: SyntaxWarning: invalid escape sequence '\\)'\n[DEBUG] In file \"/tmp/tmpwnngfsio/hydra-genetics-fusions-7fefd74/workflow/rules/gene_fuse.smk\":  Formatted content is different from original\n[INFO] 8 file(s) would be changed \ud83d\ude2c\n[INFO] 1 file(s) would be left unchanged \ud83c\udf89\n\nsnakefmt version: 0.11.5",
     "full_name": "hydra-genetics/fusions",
-    "latest_release": "v0.3.2",
-    "linting": "ModuleNotFoundError in file \"/tmp/tmpghbnf5pr/hydra-genetics-fusions-c9e1582/workflow/rules/common.smk\", line 10:\nNo module named 'hydra_genetics'\n  File \"/tmp/tmpghbnf5pr/hydra-genetics-fusions-c9e1582/workflow/rules/common.smk\", line 10, in <module>\n",
+    "latest_release": "v0.4.0",
+    "linting": "/home/runner/work/snakemake-workflow-catalog/snakemake-workflow-catalog/.pixi/envs/default/lib/python3.13/site-packages/google/auth/transport/grpc.py:43: FutureWarning: grpcio < 1.83.0 does not support Post-Quantum Cryptography (PQC). Support for non-PQC environments is deprecated. In April 2027, google-auth will raise its minimum requirements to enforce grpcio >= 1.83.0. For more details on Google Cloud's post-quantum security migration, visit: https://cloud.google.com/security/resources/post-quantum-cryptography\n  warnings.warn(\nModuleNotFoundError in file \"/tmp/tmpwnngfsio/hydra-genetics-fusions-7fefd74/workflow/rules/common.smk\", line 10:\nNo module named 'hydra_genetics'\n  File \"/tmp/tmpwnngfsio/hydra-genetics-fusions-7fefd74/workflow/rules/common.smk\", line 10, in <module>\n",
     "mandatory_flags": [],
     "non_standardized_reason": [
       "no .snakemake-workflow-catalog.yml found in repo root",
@@ -93567,7 +93615,7 @@
     "stargazers_count": 0,
     "subscribers_count": 4,
     "topics": [],
-    "updated_at": 1779961958.0,
+    "updated_at": 1797845172.0,
     "wrappers": {}
   },
   {
@@ -99691,6 +99739,30 @@
   },
   {
     "config_readme": null,
+    "data_format": 3,
+    "description": null,
+    "formatting": "[DEBUG] \n[DEBUG] In file \"/tmp/tmpqjko_lai/Snakefile\":  Formatted content is different from original\n[INFO] 1 file(s) would be changed \ud83d\ude2c\n\nsnakefmt version: 0.11.5",
+    "full_name": "jimadan/telomerase_multiomics_project",
+    "latest_release": null,
+    "linting": "/home/runner/work/snakemake-workflow-catalog/snakemake-workflow-catalog/.pixi/envs/default/lib/python3.13/site-packages/google/auth/transport/grpc.py:43: FutureWarning: grpcio < 1.83.0 does not support Post-Quantum Cryptography (PQC). Support for non-PQC environments is deprecated. In April 2027, google-auth will raise its minimum requirements to enforce grpcio >= 1.83.0. For more details on Google Cloud's post-quantum security migration, visit: https://cloud.google.com/security/resources/post-quantum-cryptography\n  warnings.warn(\nException in file \"/tmp/tmpqjko_lai/Snakefile\", line 15:\nRscript not found; configure R-4.6.2 or add Rscript to PATH\n  File \"/tmp/tmpqjko_lai/Snakefile\", line 15, in <module>\n",
+    "mandatory_flags": [],
+    "non_standardized_reason": [
+      "no .snakemake-workflow-catalog.yml found in repo root",
+      "no config/README.md found in repo root"
+    ],
+    "report": false,
+    "rulegraph": null,
+    "schemas": null,
+    "software_stack_deployment": null,
+    "standardized": false,
+    "stargazers_count": 0,
+    "subscribers_count": 0,
+    "topics": [],
+    "updated_at": 1797878808.0,
+    "wrappers": {}
+  },
+  {
+    "config_readme": null,
     "data_format": 2,
     "description": "Caprion pilot study",
     "formatting": "[DEBUG] \n[WARNING] In file \"/tmp/tmplngp8p3q/workflow/rules/prs.smk\":  Keyword \"input\" at line 28 has comments under a value.\n\tPEP8 recommends block comments appear before what they describe\n(see https://www.python.org/dev/peps/pep-0008/#id30)\n[DEBUG] In file \"/tmp/tmplngp8p3q/workflow/rules/prs.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmplngp8p3q/workflow/Snakefile\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmplngp8p3q/workflow/rules/test.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmplngp8p3q/workflow/rules/cojo.smk\":  Formatted content is different from original\n[DEBUG] \n[WARNING] In file \"/tmp/tmplngp8p3q/workflow/rules/mr.smk\":  Keyword \"input\" at line 43 has comments under a value.\n\tPEP8 recommends block comments appear before what they describe\n(see https://www.python.org/dev/peps/pep-0008/#id30)\n[ERROR] In file \"/tmp/tmplngp8p3q/workflow/rules/mr.smk\":  InvalidParameterSyntax: 97ref_col=lambda wil dcards: OUTCOMES.loc[wildcards.OutcomeCode]['COLUMNS']['REF']\n\n[DEBUG] In file \"/tmp/tmplngp8p3q/workflow/rules/mr.smk\":  \n[DEBUG] In file \"/tmp/tmplngp8p3q/workflow/rules/report.smk\":  Formatted content is different from original\n[DEBUG] \n[WARNING] In file \"/tmp/tmplngp8p3q/workflow/rules/rg.smk\":  Keyword \"input\" at line 33 has comments under a value.\n\tPEP8 recommends block comments appear before what they describe\n(see https://www.python.org/dev/peps/pep-0008/#id30)\n[DEBUG] In file \"/tmp/tmplngp8p3q/workflow/rules/rg.smk\":  Formatted content is different from original\n[INFO] 1 file(s) raised parsing errors \ud83e\udd15\n[INFO] 6 file(s) would be changed \ud83d\ude2c\n\nsnakefmt version: 0.10.2",
@@ -103893,10 +103965,10 @@
     "config_readme": null,
     "data_format": 3,
     "description": null,
-    "formatting": "[DEBUG] \n[DEBUG] In file \"/tmp/tmpf6ivi6w4/kavonrtep-ont_genome_assembly_pipeline-8cd4934/Snakefile\":  Formatted content is different from original\n[INFO] 1 file(s) would be changed \ud83d\ude2c\n\nsnakefmt version: 0.11.5",
+    "formatting": "[DEBUG] \n[DEBUG] In file \"/tmp/tmpuura8pxz/kavonrtep-ont_genome_assembly_pipeline-cdd270e/Snakefile\":  Formatted content is different from original\n[INFO] 1 file(s) would be changed \ud83d\ude2c\n\nsnakefmt version: 0.11.5",
     "full_name": "kavonrtep/ont_genome_assembly_pipeline",
-    "latest_release": "0.3.0",
-    "linting": "PermissionError in file \"/tmp/tmpf6ivi6w4/kavonrtep-ont_genome_assembly_pipeline-8cd4934/Snakefile\", line 41:\n[Errno 13] Permission denied: '/home/petr'\n  File \"/tmp/tmpf6ivi6w4/kavonrtep-ont_genome_assembly_pipeline-8cd4934/Snakefile\", line 43, in <module>\n  File \"/tmp/tmpf6ivi6w4/kavonrtep-ont_genome_assembly_pipeline-8cd4934/Snakefile\", line 41, in create_dirs\n  File \"<frozen os>\", line 218, in makedirs\n  File \"<frozen os>\", line 218, in makedirs\n  File \"<frozen os>\", line 218, in makedirs\n  File \"<frozen os>\", line 218, in makedirs\n  File \"<frozen os>\", line 228, in makedirs\n",
+    "latest_release": "0.3.1rc2",
+    "linting": "/home/runner/work/snakemake-workflow-catalog/snakemake-workflow-catalog/.pixi/envs/default/lib/python3.13/site-packages/google/auth/transport/grpc.py:43: FutureWarning: grpcio < 1.83.0 does not support Post-Quantum Cryptography (PQC). Support for non-PQC environments is deprecated. In April 2027, google-auth will raise its minimum requirements to enforce grpcio >= 1.83.0. For more details on Google Cloud's post-quantum security migration, visit: https://cloud.google.com/security/resources/post-quantum-cryptography\n  warnings.warn(\nPermissionError in file \"/tmp/tmpuura8pxz/kavonrtep-ont_genome_assembly_pipeline-cdd270e/Snakefile\", line 41:\n[Errno 13] Permission denied: '/home/petr'\n  File \"/tmp/tmpuura8pxz/kavonrtep-ont_genome_assembly_pipeline-cdd270e/Snakefile\", line 43, in <module>\n  File \"/tmp/tmpuura8pxz/kavonrtep-ont_genome_assembly_pipeline-cdd270e/Snakefile\", line 41, in create_dirs\n  File \"<frozen os>\", line 218, in makedirs\n  File \"<frozen os>\", line 218, in makedirs\n  File \"<frozen os>\", line 218, in makedirs\n  File \"<frozen os>\", line 218, in makedirs\n  File \"<frozen os>\", line 228, in makedirs\n",
     "mandatory_flags": [],
     "non_standardized_reason": [
       "no .snakemake-workflow-catalog.yml found in repo root",
@@ -103910,7 +103982,7 @@
     "stargazers_count": 0,
     "subscribers_count": 1,
     "topics": [],
-    "updated_at": 1785157093.0,
+    "updated_at": 1797845100.0,
     "wrappers": {}
   },
   {
@@ -109047,6 +109119,30 @@
     "subscribers_count": 2,
     "topics": [],
     "updated_at": 1594993695.0
+  },
+  {
+    "config_readme": null,
+    "data_format": 3,
+    "description": "PhageBind is a modular bioinformatics workflow for identifying potentially surface-exposed bacterial proteins and bacteriophage receptor-binding protein (RBP) candidates from genome sequences. It integrates protein localization, membrane topology, functional annotation, defense system detection and optional reference-based receptor annotation.",
+    "formatting": "[DEBUG] \n[DEBUG] In file \"/tmp/tmprj0_0lpd/Snakefile\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmprj0_0lpd/rules/03_bacterial_localization.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmprj0_0lpd/rules/01_quality_control.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmprj0_0lpd/rules/08_rbp_annotation.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmprj0_0lpd/rules/05_bacterial_topology.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmprj0_0lpd/rules/07_defense_annotation.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmprj0_0lpd/rules/04_phold.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmprj0_0lpd/rules/06_reference_comparison.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmprj0_0lpd/rules/02_existing_annotation.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmprj0_0lpd/rules/00_genome_annotation.smk\":  Formatted content is different from original\n[INFO] 10 file(s) would be changed \ud83d\ude2c\n\nsnakefmt version: 0.11.5",
+    "full_name": "lauramilena3/PhageBind",
+    "latest_release": null,
+    "linting": "/home/runner/work/snakemake-workflow-catalog/snakemake-workflow-catalog/.pixi/envs/default/lib/python3.13/site-packages/google/auth/transport/grpc.py:43: FutureWarning: grpcio < 1.83.0 does not support Post-Quantum Cryptography (PQC). Support for non-PQC environments is deprecated. In April 2027, google-auth will raise its minimum requirements to enforce grpcio >= 1.83.0. For more details on Google Cloud's post-quantum security migration, visit: https://cloud.google.com/security/resources/post-quantum-cryptography\n  warnings.warn(\nWorkflowError in file \"/tmp/tmprj0_0lpd/Snakefile\", line 27:\nInput directory does not exist: /tmp/tmprj0_0lpd/input/bacteria\n  File \"/tmp/tmprj0_0lpd/Snakefile\", line 27, in <module>\n",
+    "mandatory_flags": [],
+    "non_standardized_reason": [
+      "no .snakemake-workflow-catalog.yml found in repo root",
+      "no config/README.md found in repo root"
+    ],
+    "report": false,
+    "rulegraph": null,
+    "schemas": null,
+    "software_stack_deployment": null,
+    "standardized": false,
+    "stargazers_count": 0,
+    "subscribers_count": 0,
+    "topics": [],
+    "updated_at": 1797867256.0,
+    "wrappers": {}
   },
   {
     "config_readme": null,
@@ -120117,10 +120213,10 @@
     "config_readme": null,
     "data_format": 3,
     "description": null,
-    "formatting": "[DEBUG] \n[DEBUG] \n[DEBUG] \n[DEBUG] In file \"/tmp/tmpyf29709s/workflow/Snakefile\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpyf29709s/workflow/rules/dedup.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpyf29709s/workflow/rules/taxonomy.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpyf29709s/workflow/rules/demux.smk\":  Formatted content is different from original\n[DEBUG] \n[INFO] 4 file(s) would be changed \ud83d\ude2c\n[INFO] 3 file(s) would be left unchanged \ud83c\udf89\n\nsnakefmt version: 0.11.5",
+    "formatting": "[DEBUG] \n[DEBUG] \n[DEBUG] In file \"/tmp/tmpogmdnssm/milesandersonmn-eDNA_FlowerVisitors-79b0bef/workflow/rules/dedup.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpogmdnssm/milesandersonmn-eDNA_FlowerVisitors-79b0bef/workflow/rules/demux.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] \n[DEBUG] In file \"/tmp/tmpogmdnssm/milesandersonmn-eDNA_FlowerVisitors-79b0bef/workflow/rules/taxonomy.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpogmdnssm/milesandersonmn-eDNA_FlowerVisitors-79b0bef/workflow/Snakefile\":  Formatted content is different from original\n[DEBUG] \n[INFO] 4 file(s) would be changed \ud83d\ude2c\n[INFO] 3 file(s) would be left unchanged \ud83c\udf89\n\nsnakefmt version: 0.11.5",
     "full_name": "milesandersonmn/eDNA_FlowerVisitors",
-    "latest_release": null,
-    "linting": "/home/runner/work/snakemake-workflow-catalog/snakemake-workflow-catalog/.pixi/envs/default/lib/python3.13/site-packages/google/auth/transport/grpc.py:44: FutureWarning: grpcio < 1.83.0 does not support Post-Quantum Cryptography (PQC). Support for non-PQC environments is deprecated. In October 2026, google-auth will raise its minimum requirements to enforce grpcio >= 1.83.0. For more details on Google Cloud's post-quantum security migration, visit: https://cloud.google.com/security/resources/post-quantum-cryptography\n  warnings.warn(\nLints for snakefile /tmp/tmpyf29709s/workflow/rules/demux.smk:\n    * Mixed rules and functions in same snakefile.:\n      Small one-liner functions used only once should be defined as lambda\n      expressions. Other functions should be collected in a common module, e.g.\n      'rules/common.smk'. This makes the workflow steps more readable.\n      Also see:\n      https://snakemake.readthedocs.io/en/latest/snakefiles/modularization.html#includes\n    * Path composition with '+' in line 124:\n      This becomes quickly unreadable. Usually, it is better to endure some\n      redundancy against having a more readable workflow. Hence, just repeat\n      common prefixes. If path composition is unavoidable, use pathlib or\n      (python >= 3.6) string formatting with f\"...\".\n\nLints for snakefile /tmp/tmpyf29709s/workflow/rules/cluster.smk:\n    * Absolute path \"/\"unpolished\" in line 84:\n      Do not define absolute paths inside of the workflow, since this renders\n      your workflow irreproducible on other machines. Use path relative to the\n      working directory instead, or make the path configurable via a config\n      file.\n      Also see:\n      https://snakemake.readthedocs.io/en/latest/snakefiles/configuration.html#configuration\n\nLints for snakefile /tmp/tmpyf29709s/workflow/rules/chimera.smk:\n    * Absolute path \"/^>/{{s/^(>[^ ]+)( .*size=([0-9]+).*)$/\\1;size=\\3\\2/}}\" in line 59:\n      Do not define absolute paths inside of the workflow, since this renders\n      your workflow irreproducible on other machines. Use path relative to the\n      working directory instead, or make the path configurable via a config\n      file.\n      Also see:\n      https://snakemake.readthedocs.io/en/latest/snakefiles/configuration.html#configuration\n\nLints for rule check_basecall_model (line 66, /tmp/tmpyf29709s/workflow/rules/demux.smk):\n    * No log directive defined:\n      Without a log directive, all output will be printed to the terminal. In\n      distributed environments, this means that errors are harder to discover.\n      In local environments, output of concurrent jobs will be mixed and become\n      unreadable.\n      Also see:\n      https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html#log-files\n    * Specify a conda environment or container for each rule.:\n      This way, the used software for each specific step is documented, and the\n      workflow can be executed on any machine without prerequisites.\n      Also see:\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#integrated-package-management\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#running-jobs-in-containers\n\nLints for rule fastq_to_fasta (line 27, /tmp/tmpyf29709s/workflow/rules/cluster.smk):\n    * No log directive defined:\n      Without a log directive, all output will be printed to the terminal. In\n      distributed environments, this means that errors are harder to discover.\n      In local environments, output of concurrent jobs will be mixed and become\n      unreadable.\n      Also see:\n      https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html#log-files\n    * Specify a conda environment or container for each rule.:\n      This way, the used software for each specific step is documented, and the\n      workflow can be executed on any machine without prerequisites.\n      Also see:\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#integrated-package-management\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#running-jobs-in-containers\n\n",
+    "latest_release": "reference-db-2026-09-07",
+    "linting": "/home/runner/work/snakemake-workflow-catalog/snakemake-workflow-catalog/.pixi/envs/default/lib/python3.13/site-packages/google/auth/transport/grpc.py:43: FutureWarning: grpcio < 1.83.0 does not support Post-Quantum Cryptography (PQC). Support for non-PQC environments is deprecated. In April 2027, google-auth will raise its minimum requirements to enforce grpcio >= 1.83.0. For more details on Google Cloud's post-quantum security migration, visit: https://cloud.google.com/security/resources/post-quantum-cryptography\n  warnings.warn(\nAttributeError in file \"/tmp/tmpogmdnssm/milesandersonmn-eDNA_FlowerVisitors-79b0bef/workflow/rules/taxonomy.smk\", line 46:\n'Resources' object has no attribute 'setdefault'\n  File \"/tmp/tmpogmdnssm/milesandersonmn-eDNA_FlowerVisitors-79b0bef/workflow/rules/taxonomy.smk\", line 46, in <module>\n",
     "mandatory_flags": [],
     "non_standardized_reason": [
       "no .snakemake-workflow-catalog.yml found in repo root",
@@ -120134,7 +120230,7 @@
     "stargazers_count": 0,
     "subscribers_count": 0,
     "topics": [],
-    "updated_at": 1788771807.0,
+    "updated_at": 1797845351.0,
     "wrappers": {}
   },
   {
@@ -128242,10 +128338,10 @@
     "config_readme": null,
     "data_format": 3,
     "description": "A Snakemake workflow for high-throughput AlphaFold 3 structure predictions",
-    "formatting": "[DEBUG] \n[DEBUG] In file \"/tmp/tmp_mosi7zr/ntnn19-AlphaFold3_workflow-da42645/workflow/Snakefile\":  Formatted content is different from original\n[INFO] 1 file(s) would be changed \ud83d\ude2c\n\nsnakefmt version: 0.11.5",
+    "formatting": "[DEBUG] \n[DEBUG] In file \"/tmp/tmpnw26ko46/ntnn19-AlphaFold3_workflow-da42645/workflow/Snakefile\":  Formatted content is different from original\n[INFO] 1 file(s) would be changed \ud83d\ude2c\n\nsnakefmt version: 0.11.5",
     "full_name": "ntnn19/AlphaFold3_workflow",
     "latest_release": "v1.0.0",
-    "linting": "KeyError in file \"/tmp/tmp_mosi7zr/ntnn19-AlphaFold3_workflow-da42645/workflow/Snakefile\", line 67:\n'af3_container'\n  File \"/tmp/tmp_mosi7zr/ntnn19-AlphaFold3_workflow-da42645/workflow/Snakefile\", line 67, in <module>\n",
+    "linting": "/home/runner/work/snakemake-workflow-catalog/snakemake-workflow-catalog/.pixi/envs/default/lib/python3.13/site-packages/google/auth/transport/grpc.py:43: FutureWarning: grpcio < 1.83.0 does not support Post-Quantum Cryptography (PQC). Support for non-PQC environments is deprecated. In April 2027, google-auth will raise its minimum requirements to enforce grpcio >= 1.83.0. For more details on Google Cloud's post-quantum security migration, visit: https://cloud.google.com/security/resources/post-quantum-cryptography\n  warnings.warn(\nKeyError in file \"/tmp/tmpnw26ko46/ntnn19-AlphaFold3_workflow-da42645/workflow/Snakefile\", line 67:\n'af3_container'\n  File \"/tmp/tmpnw26ko46/ntnn19-AlphaFold3_workflow-da42645/workflow/Snakefile\", line 67, in <module>\n",
     "mandatory_flags": [],
     "non_standardized_reason": [
       "no .snakemake-workflow-catalog.yml found in repo root",
@@ -128256,7 +128352,7 @@
     "schemas": null,
     "software_stack_deployment": null,
     "standardized": false,
-    "stargazers_count": 4,
+    "stargazers_count": 7,
     "subscribers_count": 1,
     "topics": [
       "alphafold3",
@@ -128264,7 +128360,7 @@
       "snakemake-workflow",
       "structure-prediction"
     ],
-    "updated_at": 1779997622.0,
+    "updated_at": 1798032472.0,
     "wrappers": {}
   },
   {
@@ -130248,6 +130344,30 @@
     "subscribers_count": 0,
     "topics": [],
     "updated_at": 1790328874.0,
+    "wrappers": {}
+  },
+  {
+    "config_readme": null,
+    "data_format": 3,
+    "description": "Snakemake workflow for de novo transcriptome assembly",
+    "formatting": "[DEBUG] \n[DEBUG] In file \"/tmp/tmprhtpldxl/workflow/Snakefile\":  Formatted content is different from original\n[INFO] 1 file(s) would be changed \ud83d\ude2c\n\nsnakefmt version: 0.11.5",
+    "full_name": "oscarwallnoefer/denovo-snakeseq",
+    "latest_release": null,
+    "linting": "/home/runner/work/snakemake-workflow-catalog/snakemake-workflow-catalog/.pixi/envs/default/lib/python3.13/site-packages/google/auth/transport/grpc.py:43: FutureWarning: grpcio < 1.83.0 does not support Post-Quantum Cryptography (PQC). Support for non-PQC environments is deprecated. In April 2027, google-auth will raise its minimum requirements to enforce grpcio >= 1.83.0. For more details on Google Cloud's post-quantum security migration, visit: https://cloud.google.com/security/resources/post-quantum-cryptography\n  warnings.warn(\nLints for rule trinity (line 190, /tmp/tmprhtpldxl/workflow/Snakefile):\n    * Param outdir is a prefix of input or output file but hardcoded:\n      If this is meant to represent a file path prefix, it will fail when\n      running workflow in environments without a shared filesystem. Instead,\n      provide a function that infers the appropriate prefix from the input or\n      output file, e.g.: lambda w, input: os.path.splitext(input[0])[0]\n      Also see:\n      https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html#non-file-parameters-for-rules\n      https://snakemake.readthedocs.io/en/stable/tutorial/advanced.html#tutorial-input-functions\n\n",
+    "mandatory_flags": [],
+    "non_standardized_reason": [
+      "no .snakemake-workflow-catalog.yml found in repo root",
+      "no config/README.md found in repo root"
+    ],
+    "report": false,
+    "rulegraph": null,
+    "schemas": null,
+    "software_stack_deployment": null,
+    "standardized": false,
+    "stargazers_count": 0,
+    "subscribers_count": 0,
+    "topics": [],
+    "updated_at": 1797866286.0,
     "wrappers": {}
   },
   {

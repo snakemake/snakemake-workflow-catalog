@@ -57340,30 +57340,6 @@
   },
   {
     "config_readme": null,
-    "data_format": 3,
-    "description": "Reproducible Snakemake workflow for 16S microbiome diversity analysis: QC, alpha/beta diversity, PCoA, PERMANOVA, tested Python package, Docker and CI.",
-    "formatting": "[DEBUG] \n[DEBUG] In file \"/tmp/tmpzjdora9t/workflow/Snakefile\":  Formatted content is different from original\n[INFO] 1 file(s) would be changed \ud83d\ude2c\n\nsnakefmt version: 0.11.5",
-    "full_name": "aniruddha-navale/microbiome-diversity-workflow",
-    "latest_release": null,
-    "linting": "/home/runner/work/snakemake-workflow-catalog/snakemake-workflow-catalog/.pixi/envs/default/lib/python3.13/site-packages/google/auth/transport/grpc.py:43: FutureWarning: grpcio < 1.83.0 does not support Post-Quantum Cryptography (PQC). Support for non-PQC environments is deprecated. In April 2027, google-auth will raise its minimum requirements to enforce grpcio >= 1.83.0. For more details on Google Cloud's post-quantum security migration, visit: https://cloud.google.com/security/resources/post-quantum-cryptography\n  warnings.warn(\nLints for rule download (line 19, /tmp/tmpzjdora9t/workflow/Snakefile):\n    * Migrate long run directives into scripts or notebooks:\n      Long run directives hamper workflow readability. Use the script or\n      notebook directive instead. Note that the script or notebook directive\n      does not involve boilerplate. Similar to run, you will have direct access\n      to params, input, output, and wildcards.Only use the run directive for a\n      handful of lines.\n      Also see:\n      https://snakemake.readthedocs.io/en/latest/snakefiles/rules.html#external-scripts\n      https://snakemake.readthedocs.io/en/latest/snakefiles/rules.html#jupyter-notebook-integration\n\nLints for rule prepare (line 33, /tmp/tmpzjdora9t/workflow/Snakefile):\n    * No log directive defined:\n      Without a log directive, all output will be printed to the terminal. In\n      distributed environments, this means that errors are harder to discover.\n      In local environments, output of concurrent jobs will be mixed and become\n      unreadable.\n      Also see:\n      https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html#log-files\n    * Specify a conda environment or container for each rule.:\n      This way, the used software for each specific step is documented, and the\n      workflow can be executed on any machine without prerequisites.\n      Also see:\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#integrated-package-management\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#running-jobs-in-containers\n\nLints for rule rarefy (line 47, /tmp/tmpzjdora9t/workflow/Snakefile):\n    * No log directive defined:\n      Without a log directive, all output will be printed to the terminal. In\n      distributed environments, this means that errors are harder to discover.\n      In local environments, output of concurrent jobs will be mixed and become\n      unreadable.\n      Also see:\n      https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html#log-files\n    * Specify a conda environment or container for each rule.:\n      This way, the used software for each specific step is documented, and the\n      workflow can be executed on any machine without prerequisites.\n      Also see:\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#integrated-package-management\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#running-jobs-in-containers\n\nLints for rule alpha_diversity (line 56, /tmp/tmpzjdora9t/workflow/Snakefile):\n    * No log directive defined:\n      Without a log directive, all output will be printed to the terminal. In\n      distributed environments, this means that errors are harder to discover.\n      In local environments, output of concurrent jobs will be mixed and become\n      unreadable.\n      Also see:\n      https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html#log-files\n    * Specify a conda environment or container for each rule.:\n      This way, the used software for each specific step is documented, and the\n      workflow can be executed on any machine without prerequisites.\n      Also see:\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#integrated-package-management\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#running-jobs-in-containers\n\nLints for rule beta_diversity (line 68, /tmp/tmpzjdora9t/workflow/Snakefile):\n    * No log directive defined:\n      Without a log directive, all output will be printed to the terminal. In\n      distributed environments, this means that errors are harder to discover.\n      In local environments, output of concurrent jobs will be mixed and become\n      unreadable.\n      Also see:\n      https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html#log-files\n    * Specify a conda environment or container for each rule.:\n      This way, the used software for each specific step is documented, and the\n      workflow can be executed on any machine without prerequisites.\n      Also see:\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#integrated-package-management\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#running-jobs-in-containers\n\nLints for rule taxa_composition (line 81, /tmp/tmpzjdora9t/workflow/Snakefile):\n    * No log directive defined:\n      Without a log directive, all output will be printed to the terminal. In\n      distributed environments, this means that errors are harder to discover.\n      In local environments, output of concurrent jobs will be mixed and become\n      unreadable.\n      Also see:\n      https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html#log-files\n    * Specify a conda environment or container for each rule.:\n      This way, the used software for each specific step is documented, and the\n      workflow can be executed on any machine without prerequisites.\n      Also see:\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#integrated-package-management\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#running-jobs-in-containers\n\nLints for rule report (line 93, /tmp/tmpzjdora9t/workflow/Snakefile):\n    * No log directive defined:\n      Without a log directive, all output will be printed to the terminal. In\n      distributed environments, this means that errors are harder to discover.\n      In local environments, output of concurrent jobs will be mixed and become\n      unreadable.\n      Also see:\n      https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html#log-files\n    * Specify a conda environment or container for each rule.:\n      This way, the used software for each specific step is documented, and the\n      workflow can be executed on any machine without prerequisites.\n      Also see:\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#integrated-package-management\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#running-jobs-in-containers\n\n",
-    "mandatory_flags": [],
-    "non_standardized_reason": [
-      "no .snakemake-workflow-catalog.yml found in repo root",
-      "no config/README.md found in repo root"
-    ],
-    "report": false,
-    "rulegraph": null,
-    "schemas": null,
-    "software_stack_deployment": null,
-    "standardized": false,
-    "stargazers_count": 0,
-    "subscribers_count": 0,
-    "topics": [],
-    "updated_at": 1797168085.0,
-    "wrappers": {}
-  },
-  {
-    "config_readme": null,
     "data_format": 2,
     "description": null,
     "formatting": "[DEBUG] \n[ERROR] In file \"/tmp/tmpsf_8erjk/Snakefile\":  InvalidParameterSyntax: 34[\n#\"trinity_out_dir/Trinity.fasta\",\n#expand(\"rsem_trinity_counts/{sample_id}/{sample_id}.isoforms.results\",sample_id=config[\"reads\"].keys())\n\"dammit_out/dammit.done\"\nexpand(\"trinity_abundance/{sample_id}/quant.sf.genes\" , sample_id = config[\"reads\"].keys())\n]\n\n\n[INFO] In file \"/tmp/tmpsf_8erjk/Snakefile\":  1 file(s) raised parsing errors \ud83e\udd15\n\nsnakefmt version: 0.8.0",
@@ -57499,30 +57475,6 @@
     "subscribers_count": 1,
     "topics": [],
     "updated_at": 1657011060.0
-  },
-  {
-    "config_readme": null,
-    "data_format": 3,
-    "description": null,
-    "formatting": "[DEBUG] \n[DEBUG] In file \"/tmp/tmpttrr72sd/workflow/Snakefile\":  Formatted content is different from original\n[INFO] 1 file(s) would be changed \ud83d\ude2c\n\nsnakefmt version: 0.11.5",
-    "full_name": "anndata-omics-bridge/abp_studio",
-    "latest_release": null,
-    "linting": "ValueError in file \"/tmp/tmpttrr72sd/workflow/Snakefile\", line 34:\napb_studio: pass --configfile <corpus.yaml> (see config/corpus.example.yaml)\n  File \"/tmp/tmpttrr72sd/workflow/Snakefile\", line 34, in <module>\n",
-    "mandatory_flags": [],
-    "non_standardized_reason": [
-      "no .snakemake-workflow-catalog.yml found in repo root",
-      "no config/README.md found in repo root"
-    ],
-    "report": false,
-    "rulegraph": null,
-    "schemas": null,
-    "software_stack_deployment": null,
-    "standardized": false,
-    "stargazers_count": 0,
-    "subscribers_count": 0,
-    "topics": [],
-    "updated_at": 1783019203.0,
-    "wrappers": {}
   },
   {
     "config_readme": null,
@@ -59420,30 +59372,6 @@
   {
     "config_readme": null,
     "data_format": 3,
-    "description": null,
-    "formatting": "[DEBUG] \n[DEBUG] In file \"/tmp/tmpdlcfuppt/Snakefile\":  Formatted content is different from original\n[INFO] 1 file(s) would be changed \ud83d\ude2c\n\nsnakefmt version: 0.11.5",
-    "full_name": "arifbedelov020-create/co2-capstone",
-    "latest_release": null,
-    "linting": "/home/runner/work/snakemake-workflow-catalog/snakemake-workflow-catalog/.pixi/envs/default/lib/python3.13/site-packages/google/auth/transport/grpc.py:43: FutureWarning: grpcio < 1.83.0 does not support Post-Quantum Cryptography (PQC). Support for non-PQC environments is deprecated. In April 2027, google-auth will raise its minimum requirements to enforce grpcio >= 1.83.0. For more details on Google Cloud's post-quantum security migration, visit: https://cloud.google.com/security/resources/post-quantum-cryptography\n  warnings.warn(\nLints for rule generate_graphs (line 9, /tmp/tmpdlcfuppt/Snakefile):\n    * No log directive defined:\n      Without a log directive, all output will be printed to the terminal. In\n      distributed environments, this means that errors are harder to discover.\n      In local environments, output of concurrent jobs will be mixed and become\n      unreadable.\n      Also see:\n      https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html#log-files\n    * Specify a conda environment or container for each rule.:\n      This way, the used software for each specific step is documented, and the\n      workflow can be executed on any machine without prerequisites.\n      Also see:\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#integrated-package-management\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#running-jobs-in-containers\n\nLints for rule validate_dataset (line 21, /tmp/tmpdlcfuppt/Snakefile):\n    * No log directive defined:\n      Without a log directive, all output will be printed to the terminal. In\n      distributed environments, this means that errors are harder to discover.\n      In local environments, output of concurrent jobs will be mixed and become\n      unreadable.\n      Also see:\n      https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html#log-files\n    * Specify a conda environment or container for each rule.:\n      This way, the used software for each specific step is documented, and the\n      workflow can be executed on any machine without prerequisites.\n      Also see:\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#integrated-package-management\n      https://snakemake.readthedocs.io/en/latest/snakefiles/deployment.html#running-jobs-in-containers\n\n",
-    "mandatory_flags": [],
-    "non_standardized_reason": [
-      "no .snakemake-workflow-catalog.yml found in repo root",
-      "no config/README.md found in repo root"
-    ],
-    "report": false,
-    "rulegraph": null,
-    "schemas": null,
-    "software_stack_deployment": null,
-    "standardized": false,
-    "stargazers_count": 0,
-    "subscribers_count": 0,
-    "topics": [],
-    "updated_at": 1794916356.0,
-    "wrappers": {}
-  },
-  {
-    "config_readme": null,
-    "data_format": 3,
     "description": "Repository template for scientific programming",
     "formatting": "[DEBUG] \n[DEBUG] In file \"/tmp/tmp67fv1uzp/workflow/Snakefile\":  Formatted content is different from original\n[INFO] 1 file(s) would be changed \ud83d\ude2c\n\nsnakefmt version: 0.11.5",
     "full_name": "arikallis-j/oscillator-lab-template",
@@ -59670,30 +59598,6 @@
     "subscribers_count": 0,
     "topics": [],
     "updated_at": 1797286068.0,
-    "wrappers": {}
-  },
-  {
-    "config_readme": null,
-    "data_format": 3,
-    "description": "Snakemake + limma re-analysis of the mouse hippocampal proteome after ACT chemotherapy (McElroy et al. 2020)",
-    "formatting": "[DEBUG] \n[DEBUG] In file \"/tmp/tmp4jro1p5i/Snakefile\":  Formatted content is different from original\n[INFO] 1 file(s) would be changed \ud83d\ude2c\n\nsnakefmt version: 0.11.5",
-    "full_name": "arlindomatias/proteomics",
-    "latest_release": null,
-    "linting": null,
-    "mandatory_flags": [],
-    "non_standardized_reason": [
-      "no .snakemake-workflow-catalog.yml found in repo root",
-      "no config/README.md found in repo root"
-    ],
-    "report": false,
-    "rulegraph": null,
-    "schemas": null,
-    "software_stack_deployment": null,
-    "standardized": false,
-    "stargazers_count": 0,
-    "subscribers_count": 0,
-    "topics": [],
-    "updated_at": 1794680697.0,
     "wrappers": {}
   },
   {
@@ -62846,30 +62750,6 @@
   },
   {
     "config_readme": null,
-    "data_format": 3,
-    "description": "Temporal clustering of omics timecourses: dynamic features, named trajectory classes, publication figures",
-    "formatting": "[DEBUG] \n[DEBUG] \n[DEBUG] \n[DEBUG] \n[DEBUG] In file \"/tmp/tmp_5icjt8h/workflow/Snakefile\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmp_5icjt8h/workflow/rules/cluster.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmp_5icjt8h/workflow/rules/qc.smk\":  Formatted content is different from original\n[INFO] 3 file(s) would be changed \ud83d\ude2c\n[INFO] 3 file(s) would be left unchanged \ud83c\udf89\n\nsnakefmt version: 0.11.5",
-    "full_name": "bchick/timecourse-patterns",
-    "latest_release": null,
-    "linting": null,
-    "mandatory_flags": [],
-    "non_standardized_reason": [
-      "no .snakemake-workflow-catalog.yml found in repo root",
-      "no config/README.md found in repo root"
-    ],
-    "report": false,
-    "rulegraph": null,
-    "schemas": null,
-    "software_stack_deployment": null,
-    "standardized": false,
-    "stargazers_count": 0,
-    "subscribers_count": 0,
-    "topics": [],
-    "updated_at": 1790191628.0,
-    "wrappers": {}
-  },
-  {
-    "config_readme": null,
     "data_format": 2,
     "description": null,
     "formatting": "[DEBUG] \n[DEBUG] In file \"/tmp/tmplufq2ifn/Snakefile\":  Formatted content is different from original\n[INFO] 1 file(s) would be changed \ud83d\ude2c\n\nsnakefmt version: 0.10.2",
@@ -64167,85 +64047,6 @@
     "subscribers_count": 1,
     "topics": [],
     "updated_at": 1793792168.0,
-    "wrappers": {}
-  },
-  {
-    "config_readme": null,
-    "data_format": 2,
-    "description": null,
-    "formatting": "[DEBUG] \n[DEBUG] In file \"/tmp/tmpg20ibobn/Snakefile\":  Formatted content is different from original\n[INFO] 1 file(s) would be changed \ud83d\ude2c\n\nsnakefmt version: 0.11.2",
-    "full_name": "bhimbbiswa/MAG_assembly",
-    "latest_release": null,
-    "linting": "FileNotFoundError in file \"/tmp/tmpg20ibobn/Snakefile\", line 9:\n[Errno 2] No such file or directory: 'accession_ids.txt'\n  File \"/tmp/tmpg20ibobn/Snakefile\", line 9, in <module>\n",
-    "mandatory_flags": [],
-    "non_standardized_reason": [
-      "no .snakemake-workflow-catalog.yml found in repo root",
-      "no config/README.md found in repo root"
-    ],
-    "report": false,
-    "software_stack_deployment": null,
-    "standardized": false,
-    "stargazers_count": 0,
-    "subscribers_count": 0,
-    "topics": [],
-    "updated_at": 1762779776.0,
-    "wrappers": {}
-  },
-  {
-    "config_readme": null,
-    "data_format": 2,
-    "description": "Functional annotation of MAGs",
-    "formatting": "[DEBUG] \n[DEBUG] In file \"/tmp/tmpg1mqqzrk/Snakefile\":  Formatted content is different from original\n[INFO] 1 file(s) would be changed \ud83d\ude2c\n\nsnakefmt version: 0.11.2",
-    "full_name": "bhimbbiswa/MAG_functional_annotation",
-    "latest_release": null,
-    "linting": "WorkflowError in file \"/tmp/tmpg1mqqzrk/Snakefile\", line 4:\nWorkflow defines configfile config.yaml but it is not present or accessible (full checked path: /tmp/tmpg1mqqzrk/config.yaml).\n",
-    "mandatory_flags": [],
-    "non_standardized_reason": [
-      "no .snakemake-workflow-catalog.yml found in repo root",
-      "no config/README.md found in repo root"
-    ],
-    "report": false,
-    "software_stack_deployment": null,
-    "standardized": false,
-    "stargazers_count": 0,
-    "subscribers_count": 0,
-    "topics": [],
-    "updated_at": 1762779101.0,
-    "wrappers": {}
-  },
-  {
-    "config_readme": null,
-    "data_format": 3,
-    "description": "Pre-assembly QC, host removal and sample-provenance screening for shotgun metagenomes. Snakemake 9. Keeps all microbial reads, never writes human host reads to disk, screens a curated mitogenome panel for species mislabelling, and calls sex from host reads in stream.",
-    "formatting": "[DEBUG] \n[DEBUG] In file \"/tmp/tmp7re0le4k/bhimbbiswa-preMAPS-0c88d23/Snakefile\":  Formatted content is different from original\n[INFO] 1 file(s) would be changed \ud83d\ude2c\n\nsnakefmt version: 0.11.5",
-    "full_name": "bhimbbiswa/preMAPS",
-    "latest_release": "panel-v1.0",
-    "linting": "/home/runner/work/snakemake-workflow-catalog/snakemake-workflow-catalog/.pixi/envs/default/lib/python3.13/site-packages/google/auth/transport/grpc.py:43: FutureWarning: grpcio < 1.83.0 does not support Post-Quantum Cryptography (PQC). Support for non-PQC environments is deprecated. In April 2027, google-auth will raise its minimum requirements to enforce grpcio >= 1.83.0. For more details on Google Cloud's post-quantum security migration, visit: https://cloud.google.com/security/resources/post-quantum-cryptography\n  warnings.warn(\nLints for snakefile /tmp/tmp7re0le4k/bhimbbiswa-preMAPS-0c88d23/Snakefile:\n    * Absolute path \"/dev/stderr\" in line 202:\n      Do not define absolute paths inside of the workflow, since this renders\n      your workflow irreproducible on other machines. Use path relative to the\n      working directory instead, or make the path configurable via a config\n      file.\n      Also see:\n      https://snakemake.readthedocs.io/en/latest/snakefiles/configuration.html#configuration\n\nLints for rule mito_screen (line 217, /tmp/tmp7re0le4k/bhimbbiswa-preMAPS-0c88d23/Snakefile):\n    * Shell command directly uses variable workflow from outside of the rule:\n      It is recommended to pass all files as input and output, and non-file\n      parameters via the params directive. Otherwise, provenance tracking is\n      less accurate.\n      Also see:\n      https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html#non-file-parameters-for-rules\n\nLints for rule host_confirm (line 267, /tmp/tmp7re0le4k/bhimbbiswa-preMAPS-0c88d23/Snakefile):\n    * Shell command directly uses variable workflow from outside of the rule:\n      It is recommended to pass all files as input and output, and non-file\n      parameters via the params directive. Otherwise, provenance tracking is\n      less accurate.\n      Also see:\n      https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html#non-file-parameters-for-rules\n\nLints for rule host_report (line 312, /tmp/tmp7re0le4k/bhimbbiswa-preMAPS-0c88d23/Snakefile):\n    * No log directive defined:\n      Without a log directive, all output will be printed to the terminal. In\n      distributed environments, this means that errors are harder to discover.\n      In local environments, output of concurrent jobs will be mixed and become\n      unreadable.\n      Also see:\n      https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html#log-files\n    * Migrate long run directives into scripts or notebooks:\n      Long run directives hamper workflow readability. Use the script or\n      notebook directive instead. Note that the script or notebook directive\n      does not involve boilerplate. Similar to run, you will have direct access\n      to params, input, output, and wildcards.Only use the run directive for a\n      handful of lines.\n      Also see:\n      https://snakemake.readthedocs.io/en/latest/snakefiles/rules.html#external-scripts\n      https://snakemake.readthedocs.io/en/latest/snakefiles/rules.html#jupyter-notebook-integration\n\nLints for rule individual_id (line 356, /tmp/tmp7re0le4k/bhimbbiswa-preMAPS-0c88d23/Snakefile):\n    * No log directive defined:\n      Without a log directive, all output will be printed to the terminal. In\n      distributed environments, this means that errors are harder to discover.\n      In local environments, output of concurrent jobs will be mixed and become\n      unreadable.\n      Also see:\n      https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html#log-files\n\nLints for rule qc_summary (line 376, /tmp/tmp7re0le4k/bhimbbiswa-preMAPS-0c88d23/Snakefile):\n    * No log directive defined:\n      Without a log directive, all output will be printed to the terminal. In\n      distributed environments, this means that errors are harder to discover.\n      In local environments, output of concurrent jobs will be mixed and become\n      unreadable.\n      Also see:\n      https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html#log-files\n    * Migrate long run directives into scripts or notebooks:\n      Long run directives hamper workflow readability. Use the script or\n      notebook directive instead. Note that the script or notebook directive\n      does not involve boilerplate. Similar to run, you will have direct access\n      to params, input, output, and wildcards.Only use the run directive for a\n      handful of lines.\n      Also see:\n      https://snakemake.readthedocs.io/en/latest/snakefiles/rules.html#external-scripts\n      https://snakemake.readthedocs.io/en/latest/snakefiles/rules.html#jupyter-notebook-integration\n\nLints for rule mito_report (line 400, /tmp/tmp7re0le4k/bhimbbiswa-preMAPS-0c88d23/Snakefile):\n    * No log directive defined:\n      Without a log directive, all output will be printed to the terminal. In\n      distributed environments, this means that errors are harder to discover.\n      In local environments, output of concurrent jobs will be mixed and become\n      unreadable.\n      Also see:\n      https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html#log-files\n\nLints for rule flags (line 410, /tmp/tmp7re0le4k/bhimbbiswa-preMAPS-0c88d23/Snakefile):\n    * No log directive defined:\n      Without a log directive, all output will be printed to the terminal. In\n      distributed environments, this means that errors are harder to discover.\n      In local environments, output of concurrent jobs will be mixed and become\n      unreadable.\n      Also see:\n      https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html#log-files\n    * Migrate long run directives into scripts or notebooks:\n      Long run directives hamper workflow readability. Use the script or\n      notebook directive instead. Note that the script or notebook directive\n      does not involve boilerplate. Similar to run, you will have direct access\n      to params, input, output, and wildcards.Only use the run directive for a\n      handful of lines.\n      Also see:\n      https://snakemake.readthedocs.io/en/latest/snakefiles/rules.html#external-scripts\n      https://snakemake.readthedocs.io/en/latest/snakefiles/rules.html#jupyter-notebook-integration\n\n",
-    "mandatory_flags": [],
-    "non_standardized_reason": [
-      "no .snakemake-workflow-catalog.yml found in repo root",
-      "no config/README.md found in repo root"
-    ],
-    "report": false,
-    "rulegraph": null,
-    "schemas": null,
-    "software_stack_deployment": null,
-    "standardized": false,
-    "stargazers_count": 0,
-    "subscribers_count": 0,
-    "topics": [
-      "bioinformatics",
-      "host-removal",
-      "metagenomics",
-      "microbiome",
-      "mitogenome",
-      "quality-control",
-      "sex-determination",
-      "shotgun-metagenomics",
-      "snakemake",
-      "workflow"
-    ],
-    "updated_at": 1798134198.0,
     "wrappers": {}
   },
   {
